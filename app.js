@@ -81,10 +81,10 @@ const I18N = {
     s3t: "انسخ أو احفظ أو شارك", s3d: "انسخ أفضل إجابة، أو احفظها في حسابك، أو شاركها.",
     pricingTitle: "الأسعار", pricingSub: "ابدأ مجاناً، وترقّى عندما تحتاج.",
     freePlan: "التجربة المجانية", freePer: "/ 7 أيام",
-    freeLi1: () => `${LIMITS.trialDays} أيام تجربة مجانية: ${LIMITS.freeChat} محادثات و${LIMITS.freeImage} صور فـ النهار`, freeLi2: "كل الأدوات الأربع", freeLi3: "بدون بطاقة بنكية",
+    freeLi1: () => `${LIMITS.trialDays} أيام تجربة مجانية: ${LIMITS.freeChat} محادثات و${LIMITS.freeImage} صور فـ النهار`, freeLi2: "كل الأدوات الست", freeLi3: "بدون بطاقة بنكية",
     freeBtn: "ابدأ مجاناً",
     premPer: "/ الشهر",
-    premLi1: () => `استخدام موسّع مع كل النماذج: حتى ${LIMITS.premiumImage} صورة فـ النهار (حد استخدام عادل)`, premLi2: "كل الأدوات الأربع", premLi3: "الدفع الآمن عبر Gumroad",
+    premLi1: () => `استخدام موسّع مع كل النماذج: حتى ${LIMITS.premiumImage} صورة فـ النهار (حد استخدام عادل)`, premLi2: "كل الأدوات الست", premLi3: "الدفع الآمن عبر Gumroad",
     ctaTitle: "جاهز للانطلاق؟", ctaText: "انضم إلى المستخدمين الذين ينجزون أعمالهم بسرعة وذكاء مع QueryMix.",
     ctaBtnText: "ابدأ الآن مجاناً",
     loginTitle: "تسجيل الدخول",
@@ -193,10 +193,10 @@ const I18N = {
     s3t: "Copiez, enregistrez ou partagez", s3d: "Copiez la meilleure réponse, enregistrez-la dans votre compte ou partagez-la.",
     pricingTitle: "Tarifs", pricingSub: "Commencez gratuitement, passez à Premium quand vous voulez.",
     freePlan: "Essai gratuit", freePer: "/ 7 jours",
-    freeLi1: () => `Essai gratuit de ${LIMITS.trialDays} jours : ${LIMITS.freeChat} discussions et ${LIMITS.freeImage} images par jour`, freeLi2: "Les quatre outils", freeLi3: "Sans carte bancaire",
+    freeLi1: () => `Essai gratuit de ${LIMITS.trialDays} jours : ${LIMITS.freeChat} discussions et ${LIMITS.freeImage} images par jour`, freeLi2: "Les six outils", freeLi3: "Sans carte bancaire",
     freeBtn: "Commencer gratuitement",
     premPer: "/ mois",
-    premLi1: () => `Usage étendu avec tous les modèles : jusqu'à ${LIMITS.premiumImage} images par jour (usage équitable)`, premLi2: "Les quatre outils", premLi3: "Paiement sécurisé via Gumroad",
+    premLi1: () => `Usage étendu avec tous les modèles : jusqu'à ${LIMITS.premiumImage} images par jour (usage équitable)`, premLi2: "Les six outils", premLi3: "Paiement sécurisé via Gumroad",
     ctaTitle: "Prêt à démarrer ?", ctaText: "Rejoignez les utilisateurs qui avancent plus vite avec QueryMix.",
     ctaBtnText: "Commencer gratuitement",
     loginTitle: "Connexion",
@@ -305,10 +305,10 @@ const I18N = {
     s3t: "Copy, save or share", s3d: "Copy the best answer, save it to your account, or share it.",
     pricingTitle: "Pricing", pricingSub: "Start free, upgrade when you need to.",
     freePlan: "Free trial", freePer: "/ 7 days",
-    freeLi1: () => `${LIMITS.trialDays}-day free trial: ${LIMITS.freeChat} chats and ${LIMITS.freeImage} images per day`, freeLi2: "All four tools", freeLi3: "No credit card needed",
+    freeLi1: () => `${LIMITS.trialDays}-day free trial: ${LIMITS.freeChat} chats and ${LIMITS.freeImage} images per day`, freeLi2: "All six tools", freeLi3: "No credit card needed",
     freeBtn: "Start free",
     premPer: "/ month",
-    premLi1: () => `Extended use with every model: up to ${LIMITS.premiumImage} images per day (fair use)`, premLi2: "All four tools", premLi3: "Secure payment via Gumroad",
+    premLi1: () => `Extended use with every model: up to ${LIMITS.premiumImage} images per day (fair use)`, premLi2: "All six tools", premLi3: "Secure payment via Gumroad",
     ctaTitle: "Ready to start?", ctaText: "Join the users getting more done, faster, with QueryMix.",
     ctaBtnText: "Start free now",
     loginTitle: "Log In",
@@ -652,6 +652,18 @@ Object.assign(I18N.en, { accountMenu: "My account", dashBack: "Back", dashWelcom
 Object.assign(I18N.ar, { subPreparing: "جارٍ تحضير صفحة الدفع...", subTimeout: "السيرفر تأخر في الرد، عاود المحاولة", subRetry: "إعادة المحاولة" });
 Object.assign(I18N.fr, { subPreparing: "Préparation de la page de paiement...", subTimeout: "Le serveur met trop de temps à répondre, réessayez", subRetry: "Réessayer" });
 Object.assign(I18N.en, { subPreparing: "Preparing the checkout page...", subTimeout: "The server took too long to respond, please retry", subRetry: "Retry" });
+
+// ---------- V4.4: hero copy, tool-card copy, image alts ----------
+Object.assign(I18N.ar, { heroTitle: "سؤال واحد. إجابات متعددة من الذكاء الاصطناعي.", heroText: "قارن نماذج ذكاء اصطناعي قوية. اكتشف إجابات أفضل. اتخذ قرارات أذكى.", heroCta1: "جرّب QueryMix", heroCta2: "جرّب المعاينة المجانية",
+  tPlD: "أوصاف منتجات ومحتوى SEO وإعلانات من معلومات منتجك الحقيقية.",
+  imgAltHero: "عقل ذكاء اصطناعي مركزي متصل بعدة نماذج", imgAlt_productLab: "منتج في استوديو تصوير تجاري", imgAlt_edit: "ثلاث لوحات تمثل إجابات نماذج مرتبطة بسؤال واحد", imgAlt_image: "استوديو إبداعي لتوليد الصور", imgAlt_data: "لوحات تحليل بيانات ورسوم بيانية", imgAlt_summary: "تلخيص مستند طويل إلى نقاط أساسية", imgAlt_agents: "بيئة كتابة ذكية مع وكلاء متخصصين" });
+Object.assign(I18N.fr, { heroTitle: "Une question. Plusieurs réponses d'IA.", heroText: "Comparez de puissants modèles d'IA. Découvrez de meilleures réponses. Prenez de meilleures décisions.", heroCta1: "Essayer QueryMix", heroCta2: "Essayer l'aperçu gratuit",
+  tPlD: "Descriptions produit, contenu SEO et annonces à partir de vos vraies informations.",
+  imgAltHero: "Un cerveau d'IA central relié à plusieurs modèles", imgAlt_productLab: "Produit dans un studio photo commercial", imgAlt_edit: "Trois panneaux de réponses reliés à une seule question", imgAlt_image: "Studio créatif de génération d'images", imgAlt_data: "Tableaux de bord et graphiques d'analyse", imgAlt_summary: "Un long document résumé en points clés", imgAlt_agents: "Environnement d'écriture intelligent avec agents spécialisés" });
+Object.assign(I18N.en, { heroTitle: "One Question. Multiple AI Answers.", heroText: "Compare powerful AI models. Discover better answers. Make smarter decisions.", heroCta1: "Try QueryMix", heroCta2: "Try the free preview",
+  tPlD: "Product descriptions, SEO content and ads from your real product details.",
+  imgAltHero: "A central AI brain connected to multiple models", imgAlt_productLab: "A product in a commercial photography studio", imgAlt_edit: "Three answer panels connected to one question", imgAlt_image: "A creative image-generation studio", imgAlt_data: "Analytics dashboards and charts", imgAlt_summary: "A long document condensed into key points", imgAlt_agents: "An intelligent writing environment with specialist agents" });
+
 
 function setLanguage(lang) {
   if (!I18N[lang]) return;
@@ -2276,7 +2288,7 @@ Object.assign(I18N.en, { imgAltProductLab: "Premium product in a commercial phot
     return files[src];
   }
   function mount(slot) {
-    const candidates = [["images/" + slot.dataset.asset + ".webp", "original"]];
+    const candidates = [[slot.dataset.src || ("images/" + slot.dataset.asset + ".webp"), "original"]];
     if (slot.dataset.fallback) candidates.push([slot.dataset.fallback, "fallback"]);
     (async () => {
       for (const [src, kind] of candidates) {
@@ -2284,6 +2296,7 @@ Object.assign(I18N.en, { imgAltProductLab: "Premium product in a commercial phot
         if (!r) continue;
         const img = document.createElement("img");
         img.src = r.src; img.width = r.w; img.height = r.h;
+        if (slot.dataset.w) { img.width = +slot.dataset.w; img.height = +slot.dataset.h; }
         img.decoding = "async";
         if (!slot.dataset.eager) img.loading = "lazy";
         setAlt(img, slot);

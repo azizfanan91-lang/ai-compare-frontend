@@ -39,7 +39,7 @@
 
 <header class="nav">
   <div class="nav-in">
-    <a href="#home" class="logo" aria-label="QueryMix"><b>Mix</b>Query</a>
+    <a href="#home" class="logo" aria-label="QueryMix">Query<b>Mix</b></a>
     <nav class="links" id="links" aria-label="Main">
       <a href="#tools" data-i18n="navWorkspace"></a>
       <a href="#tools" id="navProductLab" data-i18n="productLabTab"></a>
@@ -69,46 +69,51 @@
 <main class="wrap" id="home">
 
   <section class="hero">
-    <div>
-      <a href="#tools" class="pl-badge" id="heroPlBadge">✨ <span data-i18n="plBadge"></span></a>
-      <h1 data-i18n="heroTitle">سؤال واحد. إجابات متعددة من الذكاء الاصطناعي.</h1>
+    <div class="hero-copy">
+      <a href="#product-lab" class="pl-badge" id="heroPlBadge">✨ <span data-i18n="plBadge"></span></a>
+      <h1 data-i18n="heroTitle">One Question. Multiple AI Answers.</h1>
       <p class="lead" data-i18n="heroText"></p>
       <div class="hero-btns">
-        <a href="#preview" class="btn btn-p"><span class="arrow"></span> <span data-i18n="heroCta1"></span></a>
-        <a href="#how" class="btn btn-w"><span class="arrow"></span> <span data-i18n="heroCta2"></span></a>
+        <a href="#tools" class="btn btn-p btn-lg"><span data-i18n="heroCta1"></span></a>
+        <a href="#preview" class="btn btn-w btn-lg"><span data-i18n="heroCta2"></span></a>
       </div>
+      <ul class="trust" aria-label="QueryMix">
+        <li><span aria-hidden="true">🧠</span><span data-i18n="trust1"></span></li>
+        <li><span aria-hidden="true">🌍</span><span data-i18n="trust2"></span></li>
+        <li><span aria-hidden="true">🔖</span><span data-i18n="trust3"></span></li>
+      </ul>
     </div>
-    <div class="demo" role="img" aria-label="Illustrative example of a side-by-side comparison">
-      <div class="asset asset-bg" data-asset="hero-ai" data-fallback="images/qm-hero.webp.png" data-w="1200" data-h="900" data-eager="1" data-decorative="1"></div>
-      <span class="demo-tag" data-i18n="demoExample"></span>
-      <div class="demo-q"><small data-i18n="demoYourQ"></small><span data-i18n="demoQ"></span></div>
-      <div class="demo-cards" aria-hidden="true">
-        <div class="demo-card"><b data-i18n="demoModelA"></b><div class="demo-line"></div><div class="demo-line m"></div><div class="demo-line"></div><div class="demo-line s"></div></div>
-        <div class="demo-card"><b data-i18n="demoModelB"></b><div class="demo-line m"></div><div class="demo-line"></div><div class="demo-line s"></div><div class="demo-line m"></div></div>
-        <div class="demo-card"><b data-i18n="demoModelC"></b><div class="demo-line"></div><div class="demo-line s"></div><div class="demo-line m"></div><div class="demo-line"></div></div>
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <div class="asset asset-hero" data-asset="hero-ai" data-fallback="images/qm-hero.webp.png" data-alt="imgAltHero" data-w="1600" data-h="900" data-eager="1"></div>
       </div>
+      <div class="hero-q" aria-hidden="true"><small data-i18n="demoYourQ"></small><span data-i18n="demoQ"></span></div>
     </div>
   </section>
 
-  <ul class="trust" aria-label="QueryMix">
-    <li><span aria-hidden="true">🧠</span><span data-i18n="trust1"></span></li>
-    <li><span aria-hidden="true">🌍</span><span data-i18n="trust2"></span></li>
-    <li><span aria-hidden="true">🔖</span><span data-i18n="trust3"></span></li>
-  </ul>
-
   <section class="feats" id="toolcards">
-    <button class="feat" data-tool="edit"><div class="ico"><img src="images/qm-edit.webp.png" alt="" loading="lazy"></div>
-      <div><h3 data-i18n="tEditT"></h3><p data-i18n="tEditD"></p></div></button>
-    <button class="feat" data-tool="image"><div class="ico"><img src="images/qm-image.webp.png" alt="" loading="lazy"></div>
-      <div><h3 data-i18n="tImgT"></h3><p data-i18n="tImgD"></p></div></button>
-    <button class="feat" data-tool="data"><div class="ico"><img src="images/qm-data.webp.png" alt="" loading="lazy"></div>
-      <div><h3 data-i18n="tDataT"></h3><p data-i18n="tDataD"></p></div></button>
-    <button class="feat" data-tool="summary"><div class="ico"><img src="images/qm-summary.webp.png" alt="" loading="lazy"></div>
-      <div><h3 data-i18n="tSumT"></h3><p data-i18n="tSumD"></p></div></button>
+    <button type="button" class="feat" data-tool="productLab">
+      <div class="asset asset-tool" data-asset="product-lab" data-src="images/product-lab.webp" data-icon="🛍️" data-alt="imgAlt_productLab" data-w="1600" data-h="1000"></div>
+      <div class="feat-body"><h3 data-i18n="productLabTab"></h3><p data-i18n="tPlD"></p><span class="feat-go" aria-hidden="true">→</span></div></button>
+    <button type="button" class="feat" data-tool="edit">
+      <div class="asset asset-tool" data-asset="model-comparison" data-src="images/model-comparison.webp" data-icon="⚖️" data-alt="imgAlt_edit" data-w="1600" data-h="1000"></div>
+      <div class="feat-body"><h3 data-i18n="tEditT"></h3><p data-i18n="tEditD"></p><span class="feat-go" aria-hidden="true">→</span></div></button>
+    <button type="button" class="feat" data-tool="image">
+      <div class="asset asset-tool" data-asset="image-studio" data-src="images/image-studio.webp" data-icon="🎨" data-alt="imgAlt_image" data-w="1600" data-h="1000"></div>
+      <div class="feat-body"><h3 data-i18n="tImgT"></h3><p data-i18n="tImgD"></p><span class="feat-go" aria-hidden="true">→</span></div></button>
+    <button type="button" class="feat" data-tool="data">
+      <div class="asset asset-tool" data-asset="data-analysis" data-src="images/data-analysis.webp" data-icon="📊" data-alt="imgAlt_data" data-w="1600" data-h="1000"></div>
+      <div class="feat-body"><h3 data-i18n="tDataT"></h3><p data-i18n="tDataD"></p><span class="feat-go" aria-hidden="true">→</span></div></button>
+    <button type="button" class="feat" data-tool="summary">
+      <div class="asset asset-tool" data-asset="summary" data-src="images/qm-summary.webp.png" data-icon="📝" data-alt="imgAlt_summary" data-w="1600" data-h="1000"></div>
+      <div class="feat-body"><h3 data-i18n="tSumT"></h3><p data-i18n="tSumD"></p><span class="feat-go" aria-hidden="true">→</span></div></button>
+    <button type="button" class="feat" data-tool="agents">
+      <div class="asset asset-tool" data-asset="agents" data-src="images/text-assistant.webp" data-icon="🤖" data-alt="imgAlt_agents" data-w="1600" data-h="1000"></div>
+      <div class="feat-body"><h3 data-i18n="tAgentT"></h3><p data-i18n="tAgentD"></p><span class="feat-go" aria-hidden="true">→</span></div></button>
   </section>
 
   <section class="preview-box" id="preview">
-    <img class="preview-banner" src="images/qm-compare.webp.png" alt="" width="1100" height="825" loading="lazy">
+    <img class="preview-banner" src="images/qm-hero.webp" alt="" width="1280" height="800" loading="lazy" decoding="async">
     <div class="preview-head">
       <div>
         <h2 data-i18n="previewTitle"></h2>
@@ -320,7 +325,7 @@
 
       <!-- تحليل البيانات -->
       <div data-panel="data" class="hidden">
-        <div class="asset asset-banner" data-asset="data-analysis" data-fallback="images/qm-data.webp.png" data-alt="imgAltData" data-w="1600" data-h="400"></div>
+        <div class="asset asset-banner" data-asset="data-analysis" data-alt="imgAltData" data-w="1600" data-h="400"></div>
         <label class="btn btn-w btn-sm file"><input type="file" id="dataFile" accept=".csv,.tsv,.txt,.json"><span data-i18n="uploadCsv"></span></label>
         <textarea class="ta" id="dataText" data-i18n-ph="dataPh" style="margin-top:12px"></textarea>
         <input class="inp" id="dataQ" data-i18n-ph="dataQPh" maxlength="300">
@@ -390,7 +395,7 @@
 
   <section class="steps-box" id="how">
     <h2 class="section-title" data-i18n="howTitle"></h2>
-    <div class="asset asset-wide" data-asset="model-comparison" data-fallback="images/qm-compare.webp.png" data-alt="imgAltCompare" data-w="1600" data-h="900"></div>
+    <div class="asset asset-wide" data-asset="model-comparison" data-alt="imgAltCompare" data-w="1600" data-h="900"></div>
     <div class="steps">
       <div class="step"><div class="num">1</div><h4 data-i18n="s1t"></h4><p data-i18n="s1d"></p></div>
       <div class="step"><div class="num">2</div><h4 data-i18n="s2t"></h4><p data-i18n="s2d"></p></div>
