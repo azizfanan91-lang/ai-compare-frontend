@@ -80,7 +80,7 @@
 .preview-head p{color:var(--muted);font-size:15px;margin-top:4px}
 .preview-badge{background:rgba(52,211,153,.14);color:var(--ok);border:1px solid rgba(52,211,153,.4);font-weight:800;border-radius:999px;padding:6px 12px;white-space:nowrap;font-size:13px}
 .preview-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
-.preview-gate{margin-top:18px;border:1px dashed var(--violet-300);background:rgba(109,74,255,.12);border-radius:14px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.preview-gate{margin-top:18px;border:1px dashed var(--violet-300);background:rgba(139,92,246,.12);border-radius:14px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .preview-gate p{color:var(--muted);font-size:14px}
 .preview-results{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:18px}
 @media(max-width:720px){.preview-box{padding:18px}.preview-head{display:block}.preview-badge{display:inline-block;margin-top:10px}.preview-banner{height:150px}}

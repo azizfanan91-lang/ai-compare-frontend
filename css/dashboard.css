@@ -1,12 +1,12 @@
 /* QueryMix — private Dashboard view (opened from the account menu; data from existing endpoints only) */
 body.dash-open{overflow:hidden}
 .dash-view{position:fixed;top:var(--header-h);inset-inline:0;bottom:0;z-index:40;overflow-y:auto;overscroll-behavior:contain;
-  background:var(--bg);background-image:radial-gradient(800px 380px at 90% -10%,rgba(109,74,255,.3) 0,transparent 70%),radial-gradient(640px 320px at 0% 0%,rgba(34,211,238,.14) 0,transparent 70%)}
+  background:var(--bg);background-image:radial-gradient(800px 380px at 90% -10%,rgba(139,92,246,.3) 0,transparent 70%),radial-gradient(640px 320px at 0% 0%,rgba(34,211,238,.14) 0,transparent 70%)}
 .dash-view-in{max-width:1000px;margin:0 auto;padding:20px var(--gutter) 60px}
 .dash-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
 .back-ar::before{content:"→";margin-inline-end:6px}
 html[dir="ltr"] .back-ar::before{content:"←"}
-.dash-welcome{background:var(--brand-soft),var(--glass);background:linear-gradient(135deg,rgba(109,74,255,.35),rgba(34,211,238,.12)),var(--glass);border:1px solid var(--line-strong);border-radius:var(--r-xl);padding:26px;margin-bottom:18px;box-shadow:var(--shadow-sm)}
+.dash-welcome{background:var(--brand-soft),var(--glass);background:linear-gradient(135deg,rgba(139,92,246,.35),rgba(34,211,238,.12)),var(--glass);border:1px solid var(--line-strong);border-radius:var(--r-xl);padding:26px;margin-bottom:18px;box-shadow:var(--shadow-sm)}
 .dash-welcome h2{font-family:var(--display);font-size:clamp(28px,5vw,38px);font-weight:900;margin:2px 0 6px}
 .dash-welcome h2:focus{outline:none}
 .dash-email{color:var(--muted);font-size:15px;overflow-wrap:anywhere}
@@ -35,3 +35,11 @@ html[dir="ltr"] .back-ar::before{content:"←"}
 .acct-menu button{border:0;background:transparent;color:var(--text);text-align:start;min-height:48px;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;width:100%}
 .acct-menu button:hover{background:rgba(255,255,255,.08)}
 .acct-menu button:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+
+/* V4.4: visual polish only (no logic change) */
+.dash-card{background:linear-gradient(180deg,rgba(24,33,60,.85),rgba(16,24,45,.85));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.dash-card h3{color:#DDD6FE}
+.dash-welcome{border-color:rgba(167,139,250,.45);box-shadow:0 18px 50px rgba(3,6,20,.5),0 0 60px rgba(139,92,246,.18)}
+.meter{height:12px}
+.meter>span{box-shadow:0 0 12px rgba(34,211,238,.35)}
+@media(prefers-reduced-motion:reduce){.meter>span{transition:none}}

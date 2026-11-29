@@ -1,5 +1,5 @@
 /* QueryMix — legal pages (privacy / terms); scoped to body.legal */
-body.legal{line-height:1.8;background-image:radial-gradient(800px 400px at 85% -8%,rgba(109,74,255,.22) 0,transparent 70%)}
+body.legal{line-height:1.8;background-image:radial-gradient(800px 400px at 85% -8%,rgba(139,92,246,.22) 0,transparent 70%)}
 body.legal .lg-head{position:sticky;top:0;z-index:30;background:rgba(10,15,36,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 body.legal .lg-head-in{max-width:880px;margin:0 auto;padding:8px var(--gutter);min-height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:12px}
 body.legal .langbar{display:flex;gap:6px}

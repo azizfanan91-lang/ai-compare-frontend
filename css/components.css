@@ -2,8 +2,8 @@
 
 /* Buttons */
 .btn{border:0;border-radius:12px;padding:12px 24px;min-height:48px;font-weight:700;font-size:16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s,box-shadow .15s,border-color .15s,background .15s;text-align:center}
-.btn-p{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(109,74,255,.38)}
-.btn-p:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 12px 28px rgba(109,74,255,.5)}
+.btn-p{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(139,92,246,.38)}
+.btn-p:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 12px 28px rgba(139,92,246,.5)}
 .btn-w{background:rgba(255,255,255,.06);color:var(--text);border:1.5px solid var(--line-strong)}
 .btn-w:hover:not(:disabled){border-color:var(--cyan);background:rgba(34,211,238,.08)}
 .btn-sm{padding:8px 16px;min-height:40px;font-size:15px}
@@ -16,7 +16,7 @@ html[dir="ltr"] .arrow::before{content:"›"}
 .lang button.active{background:var(--violet-d);color:#fff}
 
 /* Pills / badges */
-.pill{background:rgba(109,74,255,.2);color:#D9D0FF;border:1px solid rgba(167,139,250,.4);font-weight:700;border-radius:999px;padding:4px 14px;font-size:14px}
+.pill{background:rgba(139,92,246,.2);color:#D9D0FF;border:1px solid rgba(167,139,250,.4);font-weight:700;border-radius:999px;padding:4px 14px;font-size:14px}
 .pl-badge,.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(34,211,238,.1);color:var(--cyan);border:1px solid rgba(34,211,238,.35);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;margin-bottom:16px}
 .pl-badge:hover{border-color:var(--cyan)}
 
@@ -95,7 +95,7 @@ html[dir="ltr"] .arrow::before{content:"›"}
 .faq details{background:var(--glass);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
 .faq summary{list-style:none;cursor:pointer;padding:16px 20px;min-height:56px;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(109,74,255,.25);color:#fff;font-size:18px;line-height:1}
+.faq summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(139,92,246,.25);color:#fff;font-size:18px;line-height:1}
 .faq details[open] summary::after{content:"–"}
 .faq details[open]{border-color:rgba(167,139,250,.5)}
 .faq .faq-a{padding:0 20px 18px;color:var(--muted);font-size:15px}
