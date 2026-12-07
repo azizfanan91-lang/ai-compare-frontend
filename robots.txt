@@ -1,4 +1,3 @@
-# ملاحظة: ما كنمنعوش admin.html هنا، باش Google يقدر يقرا <meta noindex> ديالو
 User-agent: *
 Allow: /
 
