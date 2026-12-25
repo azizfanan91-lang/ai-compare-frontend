@@ -50,6 +50,38 @@
    ]
   },
   {
+   "@type": "SoftwareApplication",
+   "@id": "https://usequerymix.com/ai-model-comparison/#app",
+   "name": "QueryMix AI model comparison",
+   "url": "https://usequerymix.com/ai-model-comparison/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "description": "Web app that sends one prompt to several AI models and shows their answers side by side.",
+   "inLanguage": [
+    "en",
+    "fr",
+    "ar"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Free",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium",
+     "price": "10",
+     "priceCurrency": "USD",
+     "description": "Monthly subscription, paid through Gumroad"
+    }
+   ],
+   "publisher": {
+    "@id": "https://usequerymix.com/#org"
+   }
+  },
+  {
    "@type": "FAQPage",
    "mainEntity": [
     {
@@ -75,6 +107,14 @@
       "@type": "Answer",
       "text": "AI answers can be wrong. Comparing several models helps you spot disagreements, but you should verify important facts with reliable sources."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I compare product descriptions written by AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Product Listing Lab runs your product details through the models you select, so you can compare descriptions, SEO content and ad copy side by side. Check every claim against your real product before publishing."
+     }
     }
    ]
   }
@@ -82,10 +122,10 @@
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Cairo:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/tokens.css?v=14">
-<link rel="stylesheet" href="/css/base.css?v=14">
-<link rel="stylesheet" href="/css/components.css?v=14">
-<link rel="stylesheet" href="/css/landing.css?v=14">
+<link rel="stylesheet" href="/css/tokens.css?v=15">
+<link rel="stylesheet" href="/css/base.css?v=15">
+<link rel="stylesheet" href="/css/components.css?v=15">
+<link rel="stylesheet" href="/css/landing.css?v=15">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -99,6 +139,9 @@
 <ol><li>Write your question or task.</li><li>Choose two or three models from the list available in the workspace.</li><li>Run the comparison and read the answers side by side.</li><li>Keep the best answer, and use the Save button if you want to find it again in your account.</li></ol>
 <h2>What to look for when you compare AI answers</h2>
 <ul><li><strong>Accuracy:</strong> do the models agree on key facts? Disagreement is a signal to verify.</li><li><strong>Completeness:</strong> which answer covers what you actually need?</li><li><strong>Tone and style:</strong> does the wording fit your audience?</li><li><strong>Structure:</strong> is the answer easy to use as it is, or does it need heavy editing?</li></ul>
+<h2>Example: comparing the same product prompt</h2>
+<p>Say you sell a handmade ceramic mug and you enter this note: <em>handmade ceramic mug, matte blue glaze, 350 ml, dishwasher safe, microwave safe, comes in a gift box</em>. Each model you select receives the same note and writes its own version. You might find that one stays short and punchy, another adds more detail, and a third is more careful about what it claims. QueryMix shows them together so you can pick one or combine the best parts. This is an illustration of the process, not a recorded result: the actual text depends on the models available when you run it.</p>
+<p>This works for any text task, such as summaries, emails, explanations or <a href="/ai-product-description-generator/">product descriptions</a>. Read more in our guide to the <a href="/ai-product-description-generator/">AI product description generator</a>, also available in <a href="/fr/generateur-description-produit/" hreflang="fr" lang="fr">Français</a> and <a href="/ar/product-description-generator/" hreflang="ar" lang="ar">العربية</a>.</p>
 <h2>Who uses an AI comparison tool</h2>
 <p>Online store owners, entrepreneurs, content creators and marketers use QueryMix to compare AI-written content before they publish it. Always review the output before using it for business decisions.</p>
 <h2>More than a chat comparison</h2>
@@ -108,6 +151,8 @@
 <p>You can try the comparison for free without an account in a limited preview. An account unlocks all tools with daily limits, and Premium ($10 per month, paid through Gumroad) offers higher limits.</p>
 <h3>Which AI models can I compare?</h3>
 <p>You choose from the models currently listed in the workspace. The list changes over time and we do not guarantee that any specific model is available.</p>
+<h3>Can I compare product descriptions written by AI?</h3>
+<p>Yes. Product Listing Lab runs your product details through the models you select, so you can compare descriptions, SEO content and ad copy side by side. Check every claim against your real product before publishing.</p>
 <h3>Can I trust the answers?</h3>
 <p>AI answers can be wrong. Comparing several models helps you spot disagreements, but you should verify important facts with reliable sources.</p>
 </main>
