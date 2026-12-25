@@ -670,6 +670,174 @@ Object.assign(I18N.ar, {"pageTitle": "أداة مقارنة نماذج الذك�
 Object.assign(I18N.fr, {"pageTitle": "Outil de comparaison de modèles d'IA | Comparez plusieurs réponses – QueryMix", "metaDesc": "Comparez les réponses de plusieurs modèles d'IA avec QueryMix. Découvrez de meilleures réponses, gagnez en productivité et créez du contenu plus intelligent grâce à l'IA.", "heroTitle": "Comparez plusieurs modèles d'IA au même endroit", "heroKicker": "Une question. Plusieurs réponses d'IA.", "aboutTitle": "À propos de QueryMix", "aboutP1": "QueryMix est une plateforme de comparaison de modèles d'IA pour les propriétaires de boutiques en ligne, entrepreneurs, créateurs de contenu et marketeurs. Vous posez une question, voyez comment plusieurs modèles d'IA répondent et choisissez le résultat qui convient à votre travail.", "aboutP2": "Tarification transparente : un aperçu gratuit limité, un essai gratuit pour les nouveaux comptes, puis Premium à 10 $ par mois, payé via Gumroad.", "aboutP3": "Les réponses de l'IA peuvent contenir des erreurs. Relisez les résultats importants avant de les utiliser.", "contactLabel": "Contacter le support", "footCompare": "Comparaison de modèles d'IA", "footPL": "Générateur de descriptions produit IA", "relTools": "Essayer l'outil de comparaison", "relPL": "Product Listing Lab", "relPricing": "Voir les tarifs", "relGuide1": "Guide : comparaison de modèles d'IA", "relGuide2": "Guide : descriptions produit par IA", "skipLink": "Aller au contenu", "relTitle": "À voir aussi", "faq1Q": "Qu'est-ce que QueryMix ?", "faq1A": "QueryMix est une plateforme web où vous posez une seule question et comparez côte à côte les réponses de plusieurs modèles d'IA. Elle propose aussi des outils pour les fiches produit, la génération d'images, l'analyse de données, le résumé de documents et des agents IA spécialisés.", "faq2Q": "Comment fonctionne QueryMix ?", "faq2A": "Saisissez votre question, choisissez deux ou trois modèles dans la liste, puis lancez. QueryMix affiche la réponse de chaque modèle les unes à côté des autres pour que vous gardiez celle qui vous convient.", "faq3Q": "Qu'est-ce qu'un outil de comparaison de modèles d'IA ?", "faq3A": "C'est un outil qui envoie la même requête à différents modèles d'IA et affiche leurs réponses ensemble, afin de voir les différences de précision, de détail, de ton et de style au lieu de dépendre d'une seule réponse.", "faq4Q": "Pourquoi comparer les réponses de plusieurs modèles d'IA ?", "faq4A": "Des modèles différents peuvent répondre différemment à la même question. Les comparer aide à repérer les incohérences, à trouver des réponses plus complètes et à décider laquelle croire. Pour les faits importants, vérifiez toujours avec des sources fiables.", "faq5Q": "Puis-je comparer ChatGPT avec d'autres modèles d'IA ?", "faq5A": "QueryMix vous permet de choisir parmi les modèles actuellement disponibles dans l'espace de travail. Cette liste peut évoluer : consultez le sélecteur de modèles pour voir ceux que vous pouvez comparer aujourd'hui. Nous ne garantissons la disponibilité d'aucun modèle en particulier.", "faq6Q": "QueryMix est-il gratuit ?", "faq6A": "Vous pouvez tester la comparaison gratuitement sans compte (aperçu limité). Créer un compte débloque tous les outils, et l'usage gratuit est soumis à des limites quotidiennes. Premium offre des limites d'usage plus élevées.", "faq7Q": "QueryMix propose-t-il un essai gratuit ?", "faq7A": "Les nouveaux comptes démarrent avec un essai gratuit. La durée actuelle et les limites sont affichées dans la section Tarifs, qui les lit depuis notre service pour rester à jour.", "faq8Q": "Combien coûte QueryMix Premium ?", "faq8A": "Premium coûte 10 $ par mois, payé via Gumroad. Nous ne stockons pas votre numéro de carte. Après le paiement, utilisez le bouton de vérification dans la section Tarifs pour activer votre abonnement.", "faq9Q": "Puis-je utiliser QueryMix pour le e-commerce ?", "faq9A": "Oui. Le Product Listing Lab est conçu pour les boutiques en ligne : saisissez les détails de votre produit et comparez la façon dont différents modèles rédigent descriptions produit, contenu SEO et annonces.", "faq10Q": "QueryMix peut-il générer des descriptions de produits ?", "faq10A": "Oui. Indiquez le nom du produit, ses caractéristiques, le public cible et la langue, puis choisissez descriptions, contenu SEO, annonces ou tout. Relisez et modifiez les résultats avant de publier, car l'IA peut se tromper.", "faq11Q": "Puis-je comparer du contenu généré par IA ?", "faq11A": "Oui. Les outils de texte, comme la comparaison de modèles, les fiches produit, les résumés et les agents IA, affichent ensemble les réponses des modèles sélectionnés pour que vous choisissiez la meilleure.", "faq12Q": "QueryMix prend-il en charge plusieurs langues ?", "faq12A": "Oui. L'interface est disponible en anglais, français et arabe (avec affichage de droite à gauche). Le Product Listing Lab peut rédiger ses résultats dans ces trois langues.", "faq13Q": "Puis-je enregistrer mes résultats de comparaison ?", "faq13A": "Oui. Une fois connecté, vous pouvez enregistrer un résultat avec le bouton Enregistrer et le retrouver dans votre compte. Rien n'est enregistré sans votre action.", "faq14Q": "QueryMix convient-il aux chefs d'entreprise ?", "faq14A": "Oui. Il est conçu pour les propriétaires de boutiques en ligne, entrepreneurs, créateurs de contenu et marketeurs qui veulent comparer les résultats de l'IA avant de les utiliser. Relisez toujours les résultats avant de publier ou de décider.", "faq15Q": "Comment contacter le support QueryMix ?", "faq15A": "Écrivez à support@usequerymix.com. La Politique de confidentialité et les Conditions d'utilisation sont accessibles en bas de chaque page."});
 Object.assign(I18N.en, {"pageTitle": "AI Model Comparison Tool | Compare Multiple AI Answers – QueryMix", "metaDesc": "Compare answers from multiple AI models with QueryMix. Discover better responses, improve your productivity, and create smarter AI-powered content.", "heroTitle": "Compare Multiple AI Models in One Place", "heroKicker": "One Question. Multiple AI Answers.", "aboutTitle": "About QueryMix", "aboutP1": "QueryMix is an AI model comparison platform for online store owners, entrepreneurs, content creators and marketers. You ask one question, see how several AI models answer, and choose the result that fits your work.", "aboutP2": "Pricing is transparent: a limited free preview, a free trial for new accounts, then Premium at $10 per month paid through Gumroad.", "aboutP3": "AI answers can contain mistakes. Review important results before you use them.", "contactLabel": "Contact support", "footCompare": "AI model comparison", "footPL": "AI product description generator", "relTools": "Try the comparison tool", "relPL": "Product Listing Lab", "relPricing": "See pricing", "relGuide1": "Guide: AI model comparison", "relGuide2": "Guide: AI product descriptions", "skipLink": "Skip to content", "relTitle": "Related", "faq1Q": "What is QueryMix?", "faq1A": "QueryMix is a web platform where you ask one question and compare answers from several AI models side by side. It also includes tools for product listings, image generation, data analysis, document summarization and specialist AI agents.", "faq2Q": "How does QueryMix work?", "faq2A": "Type your question, choose two or three models from the list, and run it. QueryMix shows each model's answer next to the others so you can compare them and keep the one that fits your needs.", "faq3Q": "What is an AI model comparison tool?", "faq3A": "It is a tool that sends the same prompt to different AI models and shows their answers together, so you can see differences in accuracy, detail, tone and style instead of relying on a single response.", "faq4Q": "Why should I compare answers from multiple AI models?", "faq4A": "Different models can answer the same question differently. Comparing them helps you spot inconsistencies, find more complete answers and decide which one to trust. For important facts, always verify answers with reliable sources.", "faq5Q": "Can I compare ChatGPT with other AI models?", "faq5A": "QueryMix lets you choose from the models currently available in the workspace. That list can change over time, so check the model selector to see which models you can compare today. We do not guarantee that any specific model is available.", "faq6Q": "Is QueryMix free to use?", "faq6A": "You can try the comparison for free without an account (limited preview). Creating an account unlocks all tools, and free usage has daily limits. Premium offers higher usage limits.", "faq7Q": "Does QueryMix offer a free trial?", "faq7A": "New accounts start with a free trial. The current trial length and limits are shown in the Pricing section, which reads them from our service so they stay up to date.", "faq8Q": "How much does QueryMix Premium cost?", "faq8A": "Premium costs $10 per month and is paid through Gumroad. We do not store your card number. After paying, use the verify button in the Pricing section to activate your subscription.", "faq9Q": "Can I use QueryMix for ecommerce?", "faq9A": "Yes. The Product Listing Lab is built for online store owners: enter your product details and compare how different models write product descriptions, SEO content and ads.", "faq10Q": "Can QueryMix generate product descriptions?", "faq10A": "Yes. Enter the product name, key features, target audience and language, then choose descriptions, SEO content, ads or all of them. Review and edit the results before publishing, because AI output can contain mistakes.", "faq11Q": "Can I compare AI-generated content?", "faq11A": "Yes. The text tools, such as model comparison, product listings, summaries and AI agents, show the answers from the models you select together, so you can compare the output and pick the best one.", "faq12Q": "Does QueryMix support multiple languages?", "faq12A": "Yes. The interface is available in English, French and Arabic (with right-to-left layout). The Product Listing Lab can write its results in these three languages.", "faq13Q": "Can I save my AI comparison results?", "faq13A": "Yes. When you are signed in, you can save a result with the Save button and find it again in your account. Nothing is saved unless you choose to save it.", "faq14Q": "Is QueryMix suitable for business owners?", "faq14A": "Yes. It is designed for online store owners, entrepreneurs, content creators and marketers who want to compare AI outputs before using them. Always review AI output before publishing it or making business decisions.", "faq15Q": "How can I contact QueryMix support?", "faq15A": "Email support@usequerymix.com. The Privacy Policy and Terms of Service are linked at the bottom of every page."});
 
+
+// ---------- V4.6 P1: Product Listing Lab as the hero product + illustrative before/after ----------
+Object.assign(I18N.ar, {
+  aboutP1: "QueryMix يساعد أصحاب المتاجر الإلكترونية ورواد الأعمال وصنّاع المحتوى والمسوّقين على تحويل تفاصيل المنتج الخام إلى أوصاف ومحتوى SEO وإعلانات، ومقارنة كيف تجيب عدة نماذج ذكاء اصطناعي عن الطلب نفسه. وأنت تختار النتيجة التي تناسب عملك.",
+  pageTitle: "مولّد محتوى المنتجات ومقارنة نماذج الذكاء الاصطناعي | QueryMix",
+  metaDesc: "حوّل ملاحظاتك عن المنتج إلى وصف ومحتوى SEO ونصوص إعلانية في ثوانٍ، وقارن عدة نماذج ذكاء اصطناعي جنباً إلى جنب. معاينة مجانية بدون تسجيل.",
+  heroKicker: "لأصحاب المتاجر الإلكترونية",
+  heroTitle: "حوّل ملاحظاتك الخام عن المنتج إلى محتوى جاهز لمتجرك في ثوانٍ",
+  heroText: "اكتب بضع تفاصيل عن منتجك واحصل على وصف منتج ومحتوى SEO ونصوص إعلانية، مبنية فقط على ما تكتبه أنت. وقارن عدة نماذج ذكاء اصطناعي لتختار أفضل نسخة.",
+  heroCta1: "جرّب مختبر محتوى المنتجات", heroCta2: "جرّب المعاينة المجانية",
+  trust1: "وصف وSEO وإعلانات من نفس التفاصيل", trust2: "نتائج بالعربية والفرنسية والإنجليزية", trust3: "معاينة مجانية بدون تسجيل",
+  startHere: "ابدأ من هنا", bonusTitle: "أدوات إضافية مشمولة", bonusSub: "كل خطة تتضمن أيضاً خمس أدوات ذكاء اصطناعي أخرى في نفس مساحة العمل.",
+  toolsTitle: "مساحة العمل", toolsSub: "ابدأ بمختبر محتوى المنتجات، أو استخدم الأدوات الإضافية.",
+  s1t: "أضف تفاصيل منتجك", s1d: "اكتب ملاحظات سريعة: الاسم والمميزات والجمهور واللغة.",
+  s2t: "احصل على محتوى جاهز", s2d: "وصف ومحتوى SEO ونصوص إعلانية، وقارن عدة نماذج جنباً إلى جنب.",
+  shTitle: "من ملاحظة خام إلى محتوى جاهز لمتجرك", shSub: "نموذج لما ينتجه مختبر محتوى المنتجات من بضع تفاصيل خام.",
+  shNote: "مثال توضيحي فقط، وليس نتيجة عميل حقيقي. تعتمد نتيجتك على التفاصيل التي تدخلها والنموذج الذي تختاره.",
+  shBeforeH: "قبل: ملاحظتك الخام", shAfterH: "بعد: محتوى منتجك",
+  shRaw: "كوب سيراميك يدوي، طلاء أزرق مطفي، 350 مل، يدخل غسالة الصحون، يدخل الميكروويف، يأتي في علبة هدية",
+  shLTitle: "العنوان", shLDesc: "الوصف", shLBul: "النقاط الرئيسية", shLSeo: "عنوان SEO ووصف الميتا", shLAd: "نص إعلاني",
+  shOutTitle: "كوب سيراميك يدوي، أزرق مطفي، 350 مل – آمن لغسالة الصحون والميكروويف",
+  shOutDesc: "كوب سيراميك مصنوع يدوياً بطلاء أزرق مطفي وسعة 350 مل. آمن للاستخدام في غسالة الصحون والميكروويف، ويأتي في علبة هدية.",
+  shB1: "سيراميك مصنوع يدوياً", shB2: "طلاء أزرق مطفي", shB3: "سعة 350 مل", shB4: "آمن للاستخدام في غسالة الصحون والميكروويف", shB5: "علبة هدية مرفقة",
+  shSeoT: "كوب سيراميك يدوي 350 مل، أزرق مطفي | علبة هدية مرفقة",
+  shSeoD: "كوب سيراميك أزرق مطفي مصنوع يدوياً، سعة 350 مل. آمن لغسالة الصحون والميكروويف، ويأتي في علبة هدية.",
+  shAdFb: "كوب مصنوع يدوياً، آمن لغسالة الصحون والميكروويف.", shAdIg: "أزرق مطفي. صناعة يدوية. 350 مل. علبة هدية مرفقة.", shAdTt: "فتح علبة كوب سيراميك أزرق مطفي مصنوع يدوياً.",
+  shCta: "جرّبها مع منتجك"
+});
+Object.assign(I18N.fr, {
+  aboutP1: "QueryMix aide les propriétaires de boutiques en ligne, entrepreneurs, créateurs de contenu et marketeurs à transformer des détails produit bruts en descriptions, contenu SEO et publicités, et à comparer la façon dont plusieurs modèles d'IA répondent à la même demande. Vous choisissez le résultat qui convient à votre travail.",
+  pageTitle: "Générateur de fiches produit et comparaison d'IA | QueryMix",
+  metaDesc: "Transformez vos notes produit en description, contenu SEO et textes publicitaires en quelques secondes, et comparez plusieurs modèles d'IA côte à côte. Aperçu gratuit, sans inscription.",
+  heroKicker: "Pour les propriétaires de boutiques en ligne",
+  heroTitle: "Transformez vos notes brutes en contenu prêt pour votre boutique en quelques secondes",
+  heroText: "Saisissez quelques détails sur votre produit et obtenez une description, du contenu SEO et des textes publicitaires, basés uniquement sur ce que vous fournissez. Comparez plusieurs modèles d'IA pour choisir la meilleure version.",
+  heroCta1: "Essayer Product Listing Lab", heroCta2: "Essayer l'aperçu gratuit",
+  trust1: "Description, SEO et pubs depuis les mêmes détails", trust2: "Résultats en arabe · français · anglais", trust3: "Aperçu gratuit, sans inscription",
+  startHere: "Commencez ici", bonusTitle: "Outils bonus inclus", bonusSub: "Chaque offre inclut aussi cinq autres outils d'IA dans le même espace de travail.",
+  toolsTitle: "Espace de travail", toolsSub: "Commencez par Product Listing Lab, ou utilisez les outils bonus.",
+  s1t: "Ajoutez les détails de votre produit", s1d: "Saisissez quelques notes : nom, caractéristiques, public et langue.",
+  s2t: "Obtenez du contenu prêt à l'emploi", s2d: "Description, contenu SEO et pubs, puis comparez plusieurs modèles côte à côte.",
+  shTitle: "D'une note brute à du contenu prêt pour votre boutique", shSub: "Un exemple de ce que Product Listing Lab produit à partir de quelques détails bruts.",
+  shNote: "Exemple illustratif, pas un résultat client réel. Votre résultat dépend des détails fournis et du modèle choisi.",
+  shBeforeH: "Avant : votre note brute", shAfterH: "Après : votre contenu produit",
+  shRaw: "mug céramique fait main, émail bleu mat, 350 ml, passe au lave-vaisselle, passe au micro-ondes, livré en boîte cadeau",
+  shLTitle: "Titre", shLDesc: "Description", shLBul: "Points clés", shLSeo: "Titre SEO et méta-description", shLAd: "Textes publicitaires",
+  shOutTitle: "Mug en céramique fait main, bleu mat, 350 ml – Lave-vaisselle et micro-ondes",
+  shOutDesc: "Un mug en céramique fait main, à l'émail bleu mat, d'une capacité de 350 ml. Il passe au lave-vaisselle et au micro-ondes, et il est livré dans une boîte cadeau.",
+  shB1: "Céramique faite main", shB2: "Émail bleu mat", shB3: "Capacité de 350 ml", shB4: "Compatible lave-vaisselle et micro-ondes", shB5: "Boîte cadeau incluse",
+  shSeoT: "Mug en céramique fait main 350 ml, bleu mat | Boîte cadeau incluse",
+  shSeoD: "Mug en céramique bleu mat fait main, 350 ml. Compatible lave-vaisselle et micro-ondes, livré en boîte cadeau.",
+  shAdFb: "Un mug fait main qui passe au lave-vaisselle et au micro-ondes.", shAdIg: "Bleu mat. Fait main. 350 ml. Boîte cadeau incluse.", shAdTt: "Unboxing d'un mug en céramique bleu mat fait main.",
+  shCta: "Essayer avec votre produit"
+});
+Object.assign(I18N.en, {
+  aboutP1: "QueryMix helps online store owners, entrepreneurs, content creators and marketers turn rough product details into descriptions, SEO content and ads, and compare how several AI models answer the same request. You choose the result that fits your work.",
+  pageTitle: "Product Listing Generator & AI Model Comparison | QueryMix",
+  metaDesc: "Turn rough product notes into product descriptions, SEO content and ad copy in seconds, and compare several AI models side by side. Free preview, no signup.",
+  heroKicker: "For online store owners",
+  heroTitle: "Turn rough product notes into store-ready content in seconds",
+  heroText: "Write a few details about your product and get a product description, SEO content and ad copy, built only from what you tell us. Compare several AI models to pick the best version.",
+  heroCta1: "Try Product Listing Lab", heroCta2: "Try the free preview",
+  trust1: "Description, SEO and ads from the same details", trust2: "Arabic · French · English output", trust3: "Free preview, no signup",
+  startHere: "Start here", bonusTitle: "Bonus tools included", bonusSub: "Every plan also includes five more AI tools in the same workspace.",
+  toolsTitle: "Your workspace", toolsSub: "Start with Product Listing Lab, or use the bonus tools.",
+  s1t: "Add your product details", s1d: "Type a few rough notes: name, features, audience and language.",
+  s2t: "Get ready-to-edit content", s2d: "Description, SEO content and ads, then compare several models side by side.",
+  shTitle: "From a rough note to store-ready content", shSub: "A sample of what Product Listing Lab produces from a few raw details.",
+  shNote: "Illustrative sample, not a real customer result. Your output depends on the details you provide and the model you choose.",
+  shBeforeH: "Before: your rough note", shAfterH: "After: your product content",
+  shRaw: "handmade ceramic mug, matte blue glaze, 350 ml, dishwasher safe, microwave safe, comes in a gift box",
+  shLTitle: "Title", shLDesc: "Description", shLBul: "Key bullets", shLSeo: "SEO title and meta description", shLAd: "Ad copy",
+  shOutTitle: "Handmade Ceramic Mug, Matte Blue, 350 ml – Dishwasher & Microwave Safe",
+  shOutDesc: "A handmade ceramic mug with a matte blue glaze and a 350 ml capacity. It is dishwasher safe and microwave safe, and it comes in a gift box.",
+  shB1: "Handmade ceramic", shB2: "Matte blue glaze", shB3: "350 ml capacity", shB4: "Dishwasher and microwave safe", shB5: "Gift box included",
+  shSeoT: "Handmade Ceramic Mug 350 ml, Matte Blue | Gift Box Included",
+  shSeoD: "Handmade matte blue ceramic mug, 350 ml. Dishwasher and microwave safe, supplied in a gift box.",
+  shAdFb: "A handmade mug that goes in the dishwasher and the microwave.", shAdIg: "Matte blue. Handmade. 350 ml. Gift box included.", shAdTt: "Unboxing a handmade matte blue ceramic mug.",
+  shCta: "Try it with your product"
+});
+
+
+// ---------- V4.6 P2 + P5 strings ----------
+Object.assign(I18N.ar, {
+  plTaskKit: "حزمة الإدراج الكاملة (موصى بها)",
+  kitL_TITLE: "العنوان", kitL_DESCRIPTION: "الوصف", kitL_BULLETS: "النقاط الرئيسية", kitL_SEO_TITLE: "عنوان SEO", kitL_SEO_DESCRIPTION: "وصف SEO (ميتا)", kitL_AD_FACEBOOK: "إعلان Facebook", kitL_AD_INSTAGRAM: "إعلان Instagram", kitL_AD_TIKTOK: "إعلان TikTok",
+  csvBtn: "تنزيل CSV", csvFormatLabel: "صيغة CSV", csvGeneric: "عام (YouCan وغيرها)", csvNote: "غير مجرّب على استيراد حقيقي: جرّب بمنتج واحد أولاً. في YouCan طابق الأعمدة يدوياً.",
+  bvTitle: "نبرة علامتي (تُحفظ على جهازك فقط)", bvTone: "النبرة (مثلاً: ودّية، فاخرة)", bvUse: "كلمات تفضّلها", bvAvoid: "كلمات تتجنبها", bvNotes: "ملاحظات أسلوب", bvApplyLabel: "طبّق نبرة علامتي على الطلبات", bvSaveBtn: "حفظ", bvClearBtn: "مسح",
+  bvSaved: "تم الحفظ على هذا الجهاز.", bvCleared: "تم المسح.", bvSaveFail: "تعذّر الحفظ في المتصفح.", bvHint: "تُستعمل كتوجيه للأسلوب فقط، ولا تُعتبر مصدراً لمعلومات المنتج.",
+  plExampleBtn: "املأ بمثال", exName: "كوب سيراميك يدوي", exFeatures: "سيراميك مصنوع يدوياً، طلاء أزرق مطفي، سعة 350 مل، آمن لغسالة الصحون، آمن للميكروويف، يأتي في علبة هدية", exAudience: "محبّو القهوة والهدايا المميزة",
+  wakingMsg: "جارٍ إيقاظ محرك الذكاء الاصطناعي… أول طلب بعد فترة توقف قد يستغرق حتى دقيقة. انتظر قليلاً.",
+  timeoutMsg: "انتهت المهلة بعد 60 ثانية. قد يكون الطلب قد احتُسب بالفعل، فأعد المحاولة فقط إن احتجت.", retryBtn: "أعد المحاولة",
+  cachedLabel: "نسخة محفوظة محلياً",
+  statsTitle: (r, c) => `إحصائيات محسوبة في متصفحك: ${r} صفاً، ${c} عموداً`, statsCol: "العمود", statsType: "النوع", statsNulls: "فارغ", statsSum: "المجموع", statsMean: "المتوسط", statsMin: "الأدنى", statsMax: "الأعلى", statsNumber: "رقمي", statsText: "نصي",
+  statsNote: "هذه الأرقام تُحسب بالكود وتُرسل للنموذج للتفسير فقط.",
+  heroText: "اكتب بضع تفاصيل عن منتجك واحصل بضغطة واحدة على عنوان ووصف ونقاط رئيسية وبيانات SEO وجمل إعلانية، مبنية فقط على ما تكتبه أنت. وقارن عدة نماذج لتختار أفضل نسخة.",
+  trust1: "عنوان ووصف وSEO وإعلانات بضغطة واحدة", s2d: "عنوان ووصف ونقاط وSEO وإعلانات، وقارن عدة نماذج جنباً إلى جنب.", shLAd: "جُمل إعلانية"
+});
+Object.assign(I18N.fr, {
+  plTaskKit: "Kit de fiche complet (recommandé)",
+  kitL_TITLE: "Titre", kitL_DESCRIPTION: "Description", kitL_BULLETS: "Points clés", kitL_SEO_TITLE: "Titre SEO", kitL_SEO_DESCRIPTION: "Méta-description SEO", kitL_AD_FACEBOOK: "Accroche Facebook", kitL_AD_INSTAGRAM: "Accroche Instagram", kitL_AD_TIKTOK: "Accroche TikTok",
+  csvBtn: "Télécharger le CSV", csvFormatLabel: "Format CSV", csvGeneric: "Générique (YouCan, autres)", csvNote: "Non testé sur un vrai import : essayez d'abord avec un produit. Pour YouCan, associez les colonnes manuellement.",
+  bvTitle: "Ma voix de marque (enregistrée sur cet appareil uniquement)", bvTone: "Ton (ex. : chaleureux, premium)", bvUse: "Mots à privilégier", bvAvoid: "Mots à éviter", bvNotes: "Notes de style", bvApplyLabel: "Appliquer ma voix de marque aux demandes", bvSaveBtn: "Enregistrer", bvClearBtn: "Effacer",
+  bvSaved: "Enregistré sur cet appareil.", bvCleared: "Effacé.", bvSaveFail: "Impossible d'enregistrer dans le navigateur.", bvHint: "Sert uniquement de guide de style, jamais de source d'informations produit.",
+  plExampleBtn: "Remplir avec un exemple", exName: "Mug en céramique fait main", exFeatures: "céramique faite main, émail bleu mat, capacité de 350 ml, passe au lave-vaisselle, passe au micro-ondes, livré en boîte cadeau", exAudience: "Amateurs de café et de cadeaux originaux",
+  wakingMsg: "Réveil du moteur d'IA en cours… la première requête après une pause peut prendre jusqu'à une minute. Merci de patienter.",
+  timeoutMsg: "Délai dépassé après 60 secondes. La requête a peut-être déjà été comptée : ne réessayez que si nécessaire.", retryBtn: "Réessayer",
+  cachedLabel: "copie locale",
+  statsTitle: (r, c) => `Statistiques calculées dans votre navigateur : ${r} lignes, ${c} colonnes`, statsCol: "Colonne", statsType: "Type", statsNulls: "Vides", statsSum: "Somme", statsMean: "Moyenne", statsMin: "Min", statsMax: "Max", statsNumber: "numérique", statsText: "texte",
+  statsNote: "Ces chiffres sont calculés par du code et transmis au modèle uniquement pour interprétation.",
+  heroText: "Saisissez quelques détails sur votre produit et obtenez en un clic un titre, une description, des points clés, du SEO et des accroches publicitaires, basés uniquement sur ce que vous fournissez. Comparez plusieurs modèles pour choisir la meilleure version.",
+  trust1: "Titre, description, SEO et pubs en un clic", s2d: "Titre, description, points clés, SEO et pubs, puis comparez plusieurs modèles côte à côte.", shLAd: "Accroches publicitaires"
+});
+Object.assign(I18N.en, {
+  plTaskKit: "Full listing kit (recommended)",
+  kitL_TITLE: "Title", kitL_DESCRIPTION: "Description", kitL_BULLETS: "Key bullets", kitL_SEO_TITLE: "SEO title", kitL_SEO_DESCRIPTION: "SEO meta description", kitL_AD_FACEBOOK: "Facebook ad hook", kitL_AD_INSTAGRAM: "Instagram ad hook", kitL_AD_TIKTOK: "TikTok ad hook",
+  csvBtn: "Download CSV", csvFormatLabel: "CSV format", csvGeneric: "Generic (YouCan, others)", csvNote: "Not tested on a real import: try one product first. For YouCan, map the columns manually.",
+  bvTitle: "My brand voice (saved on this device only)", bvTone: "Tone (e.g. friendly, premium)", bvUse: "Words to prefer", bvAvoid: "Words to avoid", bvNotes: "Style notes", bvApplyLabel: "Apply my brand voice to requests", bvSaveBtn: "Save", bvClearBtn: "Clear",
+  bvSaved: "Saved on this device.", bvCleared: "Cleared.", bvSaveFail: "Could not save in this browser.", bvHint: "Used as style guidance only, never as a source of product facts.",
+  plExampleBtn: "Fill with an example", exName: "Handmade ceramic mug", exFeatures: "handmade ceramic, matte blue glaze, 350 ml capacity, dishwasher safe, microwave safe, comes in a gift box", exAudience: "Coffee lovers and gift shoppers",
+  wakingMsg: "Waking up the AI engine… the first request after a pause can take up to a minute. Please wait.",
+  timeoutMsg: "Timed out after 60 seconds. The request may already have been counted, so retry only if you need to.", retryBtn: "Retry",
+  cachedLabel: "local copy",
+  statsTitle: (r, c) => `Statistics computed in your browser: ${r} rows, ${c} columns`, statsCol: "Column", statsType: "Type", statsNulls: "Empty", statsSum: "Sum", statsMean: "Mean", statsMin: "Min", statsMax: "Max", statsNumber: "number", statsText: "text",
+  statsNote: "These numbers are computed by code and sent to the model for interpretation only.",
+  heroText: "Write a few details about your product and get a title, description, key bullets, SEO meta and ad hooks in one click, built only from what you tell us. Compare several AI models to pick the best version.",
+  trust1: "Title, description, SEO and ads in one click", s2d: "Title, description, bullets, SEO and ads, then compare several models side by side.", shLAd: "Ad hooks"
+});
+
+
+// ---------- V4.6 P3: payment status steps + billing toggle ----------
+Object.assign(I18N.ar, {
+  checkSubText: "دفعت؟ تحقق من تفعيل اشتراكي",
+  payStep1T: "ادفع عبر Gumroad", payStep1D: "استخدم نفس البريد الإلكتروني الخاص بحسابك في QueryMix.",
+  payStep2T: "فعّل Premium", payStep2D: "بعد الدفع اضغط زر التحقق. يؤكد خادمنا التفعيل، وقد يستغرق ذلك بضع دقائق.",
+  payWaiting: "في انتظار تأكيد الدفع. إذا دفعت بالفعل، اضغط زر التحقق.",
+  payHelpTitle: "الاشتراك لم يُفعَّل بعد؟",
+  payHelp1: (email) => `تأكد أنك دفعت بنفس البريد الإلكتروني لهذا الحساب: ${email || ""}`,
+  payHelp2: "قد يستغرق التفعيل بضع دقائق. اضغط زر التحقق مرة أخرى بعد قليل.",
+  payHelp3: "ما زالت المشكلة؟ راسلنا مع إيصال Gumroad:",
+  billGroup: "فترة الفوترة", billMonthly: "شهري", billAnnual: "سنوي", billSave: "وفّر 20%", billSoon: "قريباً",
+  billNote: "الخطة السنوية: 96$ في السنة (8$ شهرياً). قريباً.", billNoteLive: "الخطة السنوية: 96$ في السنة، وفّر 20% مقارنة بالدفع الشهري.", premPerYear: "/ سنة"
+});
+Object.assign(I18N.fr, {
+  checkSubText: "J'ai payé : vérifier mon activation",
+  payStep1T: "Payez sur Gumroad", payStep1D: "Utilisez le même e-mail que votre compte QueryMix.",
+  payStep2T: "Activez Premium", payStep2D: "Après le paiement, appuyez sur Vérifier. Notre serveur confirme l'activation, ce qui peut prendre quelques minutes.",
+  payWaiting: "En attente de la confirmation du paiement. Si vous avez déjà payé, appuyez sur Vérifier.",
+  payHelpTitle: "Toujours pas activé ?",
+  payHelp1: (email) => `Vérifiez que vous avez payé avec le même e-mail que ce compte : ${email || ""}`,
+  payHelp2: "L'activation peut prendre quelques minutes. Appuyez de nouveau sur Vérifier dans un instant.",
+  payHelp3: "Toujours bloqué ? Envoyez-nous votre reçu Gumroad :",
+  billGroup: "Période de facturation", billMonthly: "Mensuel", billAnnual: "Annuel", billSave: "Économisez 20 %", billSoon: "Bientôt",
+  billNote: "Offre annuelle : 96 $ par an (8 $ par mois). Bientôt disponible.", billNoteLive: "Offre annuelle : 96 $ par an, soit 20 % d'économie par rapport au mensuel.", premPerYear: "/ an"
+});
+Object.assign(I18N.en, {
+  checkSubText: "I've paid: verify my activation",
+  payStep1T: "Pay on Gumroad", payStep1D: "Use the same email as your QueryMix account.",
+  payStep2T: "Activate Premium", payStep2D: "After paying, press Verify. Our server confirms the activation, which can take a few minutes.",
+  payWaiting: "Waiting for payment confirmation. If you have already paid, press Verify.",
+  payHelpTitle: "Still not active?",
+  payHelp1: (email) => `Make sure you paid with the same email as this account: ${email || ""}`,
+  payHelp2: "Activation can take a few minutes. Press Verify again shortly.",
+  payHelp3: "Still stuck? Email us your Gumroad receipt:",
+  billGroup: "Billing period", billMonthly: "Monthly", billAnnual: "Annual", billSave: "Save 20%", billSoon: "Coming soon",
+  billNote: "Annual plan: $96 per year ($8 per month). Coming soon.", billNoteLive: "Annual plan: $96 per year, 20% less than paying monthly.", premPerYear: "/ year"
+});
+
 function setLanguage(lang) {
   if (!I18N[lang]) return;
   currentLang = lang;
@@ -998,9 +1166,11 @@ function logout() {
   $("subscribeLink").removeAttribute("href");
   $("subscribeStatus").textContent = "";
   $("subRetryBtn").classList.add("hidden");
+  clearPayStarted(); setPayState("idle");
   ["editResults", "dataResults", "sumResults", "imgResults"].forEach(id => $(id).innerHTML = "");
   $("limitBanner").classList.add("hidden");
   clearSession();
+  qmCache.del("recent_saved"); qmCache.del("pl_draft");
   updateNav();
   renderUsage();
   renderImgUsage(null);
@@ -1082,8 +1252,9 @@ async function loadFreeModels() {
         return a.label.localeCompare(b.label);
       })
       .slice(0, 8);
+    qmCache.set("models", MODELS);
   } catch (err) {
-    MODELS = FALLBACK_MODELS;
+    MODELS = qmCache.get("models", 7 * 24 * 3600 * 1000) || FALLBACK_MODELS;
   }
 
   selectedModels = new Set(MODELS.slice(0, DEFAULT_SELECTED).map(m => m.id));
@@ -1149,7 +1320,7 @@ $('previewRun').onclick = async () => {
   const button = $('previewRun'); button.disabled = true; button.textContent = t('working');
   $('previewResults').innerHTML = `<div class="muted" style="grid-column:1/-1">${t('working')}</div>`;
   try {
-    const res = await fetchWithTimeout(BACKEND_URL + '/api/preview', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ prompt, models:[...previewSelectedModels] }) }, 90000);
+    const res = await fetchWithRetry(BACKEND_URL + '/api/preview', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ prompt, models:[...previewSelectedModels] }) }, 90000, () => { $('previewResults').innerHTML = `<div class="muted" style="grid-column:1/-1">${t('wakingMsg')}</div>`; });
     const data = await res.json();
     if (res.status === 429 && data.preview_used) { openAuth(true); throw new Error(data.error); }
     if (!res.ok) throw new Error(data.error || t('genericError'));
@@ -1248,12 +1419,21 @@ async function loadSavedResults() {
     if (res.status === 401) return sessionExpired();
     const data = await res.json();
     renderSavedResults(data.results || []);
+    qmCache.set("recent_saved", (data.results || []).slice(0, 5).map(r => ({ id: r.id, title: r.title, model: r.model, kind: r.kind, created_at: r.created_at })));
   } catch (err) {
     box.replaceChildren();
     const note = document.createElement("div");
     note.className = "saved-empty";
     note.textContent = t("genericError");
     box.appendChild(note);
+    // metadata of the last 5 saved results, kept locally (no content), shown read-only
+    (qmCache.get("recent_saved", 30 * 24 * 3600 * 1000) || []).forEach(item => {
+      const row = document.createElement("div"); row.className = "saved-item";
+      const info = document.createElement("div");
+      const title = document.createElement("strong"); title.textContent = item.title || t("savedTitle");
+      const meta = document.createElement("small"); meta.textContent = `${item.model || item.kind || "AI"} · ${item.created_at ? new Date(item.created_at).toLocaleDateString() : ""} · ${t("cachedLabel")}`;
+      info.append(title, meta); row.appendChild(info); box.appendChild(row);
+    });
   }
 }
 
@@ -1336,6 +1516,8 @@ async function refreshUsage() {
     if (res.status === 401) { sessionExpired(); return; }
     lastUsage = await res.json();
     renderUsage();
+    if (lastUsage.is_premium) clearPayStarted();
+    else if (payStarted() && payStateCur === "idle") { setPayState("waiting"); setSubStatus("payWaiting", "pending"); }
     if (!lastUsage.is_premium) setupSubscribeLink();
   } catch (err) {
     // silent fail
@@ -1379,6 +1561,64 @@ function isValidCheckoutUrl(u) {
     return x.protocol === "https:" && (/(^|\.)gumroad\.com$/.test(x.hostname) || x.hostname === "gum.co");
   } catch (e) { return false; }
 }
+// ---------- V4.6 P3: payment status (2 steps) ----------
+const PAY_KEY = "qm_pay_started";
+let payStateCur = "idle", lastAutoVerify = 0;
+function payStarted() {
+  try { const o = JSON.parse(localStorage.getItem(PAY_KEY) || "null"); return !!o && o.email === userEmail && Date.now() - o.t < 7 * 24 * 3600 * 1000; } catch (e) { return false; }
+}
+function clearPayStarted() { try { localStorage.removeItem(PAY_KEY); } catch (e) {} }
+function markPayStarted() {
+  try { localStorage.setItem(PAY_KEY, JSON.stringify({ email: userEmail, t: Date.now() })); } catch (e) {}
+  setPayState("waiting"); setSubStatus("payWaiting", "pending");
+}
+// states: idle | waiting | verifying | notyet | error | active  (presentation only; Premium is only set by the backend)
+function setPayState(state) {
+  payStateCur = state;
+  const done1 = state !== "idle";
+  $("payStep1").dataset.s = done1 ? "done" : "current";
+  $("payStep2").dataset.s = state === "active" ? "done" : (done1 ? "current" : "pending");
+  $("payFlow").setAttribute("aria-busy", state === "verifying" ? "true" : "false");
+  $("subscribeStatus").classList.toggle("busy", state === "verifying");
+  const showHelp = state === "waiting" || state === "notyet" || state === "error";
+  $("payHelp").classList.toggle("hidden", !showHelp);
+  if (showHelp) renderPayHelp();
+}
+function renderPayHelp() {
+  const box = $("payHelp"); box.replaceChildren();
+  const h = document.createElement("strong"); h.textContent = t("payHelpTitle");
+  const ul = document.createElement("ul");
+  [t("payHelp1", userEmail), t("payHelp2")].forEach(x => { const li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
+  const p = document.createElement("p"); p.textContent = t("payHelp3") + " ";
+  const a = document.createElement("a");
+  a.href = "mailto:support@usequerymix.com?subject=" + encodeURIComponent("QueryMix Premium activation") + "&body=" + encodeURIComponent("Account email: " + (userEmail || "") + "\n");
+  a.textContent = "support@usequerymix.com";
+  p.appendChild(a);
+  box.append(h, ul, p);
+}
+
+// ---------- V4.6 P3: billing toggle (annual stays disabled until a real Gumroad yearly URL exists) ----------
+// To enable: paste the real https Gumroad URL of the yearly product below. Leave empty until then.
+// The backend/webhook must also recognise that second product; this file does not touch it.
+const ANNUAL_CHECKOUT_URL = "";
+let billing = "monthly";
+const annualEnabled = () => !!ANNUAL_CHECKOUT_URL && isValidCheckoutUrl(ANNUAL_CHECKOUT_URL);
+function applyBilling(mode, silent) {
+  billing = (mode === "annual" && annualEnabled()) ? "annual" : "monthly";
+  const ann = billing === "annual";
+  $("billMonthly").setAttribute("aria-pressed", String(!ann)); $("billMonthly").classList.toggle("on", !ann);
+  $("billAnnual").setAttribute("aria-pressed", String(ann)); $("billAnnual").classList.toggle("on", ann);
+  $("premAmount").textContent = ann ? "96$" : "10$";
+  $("premPerEl").dataset.i18n = ann ? "premPerYear" : "premPer";
+  $("premPerEl").textContent = t(ann ? "premPerYear" : "premPer");
+  $("billNote").dataset.i18n = annualEnabled() ? "billNoteLive" : "billNote";
+  $("billNote").textContent = t($("billNote").dataset.i18n);
+  $("billSoon").classList.toggle("hidden", annualEnabled());
+  $("billAnnual").disabled = !annualEnabled();
+  $("billAnnual").setAttribute("aria-disabled", String(!annualEnabled()));
+  subscribeLinkReady = false; $("subscribeLink").removeAttribute("href");   // link depends on the period
+  if (token && !silent) setupSubscribeLink();
+}
 function setSubStatus(key, cls) {
   const el = $("subscribeStatus");
   el.textContent = key ? t(key) : "";
@@ -1391,6 +1631,10 @@ function setSubLoading(on) {
 }
 // Returns the checkout URL (with the buyer's email) or throws "timeout" | "network" | "config" | "invalid".
 async function fetchCheckoutUrl() {
+  if (billing === "annual") {
+    if (!annualEnabled()) throw "invalid";
+    return ANNUAL_CHECKOUT_URL + (ANNUAL_CHECKOUT_URL.includes("?") ? "&" : "?") + "email=" + encodeURIComponent(userEmail || "");
+  }
   let res;
   try {
     res = await fetchWithTimeout(BACKEND_URL + "/api/payment/config", {}, 15000);
@@ -1422,6 +1666,7 @@ async function startCheckout() {
     $("subscribeLink").href = url;
     subscribeLinkReady = true;
     setSubStatus("");
+    markPayStarted();
     window.location.assign(url);             // same-tab navigation is never blocked as a popup (Android Chrome safe)
   } catch (err) {
     setSubStatus(err === "timeout" ? "subTimeout" : (err === "network" ? "subCheckError" : "paymentNotReady"), "error");
@@ -1434,11 +1679,23 @@ async function startCheckout() {
 $("subscribeLink").addEventListener("click", (e) => {
   if (!token) { e.preventDefault(); openAuth(true); return; }
   // Link already prepared: let the browser open it natively (new tab, direct user gesture => no popup blocking).
-  if (subscribeLinkReady && $("subscribeLink").getAttribute("href")) return;
+  if (subscribeLinkReady && $("subscribeLink").getAttribute("href")) { markPayStarted(); return; }
   e.preventDefault();
   startCheckout();
 });
 $("subRetryBtn").onclick = startCheckout;
+$("billMonthly").onclick = () => applyBilling("monthly");
+$("billAnnual").onclick = () => { if (annualEnabled()) applyBilling("annual"); };
+applyBilling("monthly", true);
+setPayState("idle");
+// back on the tab after paying on Gumroad: verify once (read-only), at most every 20 s
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible" || !token || payStateCur !== "waiting") return;
+  if (lastUsage && lastUsage.is_premium) return;
+  if (Date.now() - lastAutoVerify < 20000) return;
+  lastAutoVerify = Date.now();
+  $("checkSubBtn").click();
+});
 
 // "Already paid?" — read-only check of the account state. Premium is only ever set by the trusted backend (Gumroad webhook).
 $("checkSubBtn").onclick = async () => {
@@ -1446,6 +1703,7 @@ $("checkSubBtn").onclick = async () => {
   if (subCheckBusy) return;
   subCheckBusy = true;
   $("checkSubBtn").disabled = true;
+  setPayState("verifying");
   setSubStatus("checkingSub");
   try {
     const res = await fetchWithTimeout(BACKEND_URL + "/api/usage", {
@@ -1455,12 +1713,15 @@ $("checkSubBtn").onclick = async () => {
     if (!res.ok) throw "server";
     const data = await res.json();
     if (data.is_premium === true) {
+      setPayState("active");
       setSubStatus("subSuccess", "success");   // confirmed by the backend
       refreshUsage();
     } else {
+      setPayState("notyet");
       setSubStatus("subNotYet", "pending");    // pending: no confirmation yet (not an error)
     }
   } catch (err) {
+    setPayState("error");
     setSubStatus(err && err.name === "AbortError" ? "subTimeout" : "subCheckError", "error");   // genuine failure
   } finally {
     subCheckBusy = false;
@@ -1497,6 +1758,227 @@ async function fetchWithTimeout(url, options = {}, ms = 60000) {
   } finally {
     clearTimeout(timer);
   }
+}
+
+
+// ---------- V4.6 P5: resilient requests (one automatic retry, cold-start message) ----------
+// Auto-retry ONLY when the request almost certainly never reached our API:
+//   - a connection error (fetch rejected, not a timeout), or
+//   - a 502/503 whose body is not JSON from our API (hosting proxy while the service wakes up).
+// A timeout is NEVER retried automatically: the server may already have counted the use.
+async function fetchWithRetry(url, options = {}, ms = 60000, onWake) {
+  const attempt = async () => {
+    try { return { res: await fetchWithTimeout(url, options, ms) }; }
+    catch (err) {
+      if (err && err.name === "AbortError") { err.timeout = true; throw err; }
+      return { netErr: err };
+    }
+  };
+  const r = await attempt();
+  let retry = !!r.netErr;
+  if (r.res && (r.res.status === 502 || r.res.status === 503)) {
+    let ourJson = false;
+    try { const j = await r.res.clone().json(); ourJson = !!j && typeof j === "object"; } catch (e) {}
+    retry = !ourJson;
+  }
+  if (!retry) { if (r.netErr) throw r.netErr; return r.res; }
+  if (onWake) onWake();
+  await new Promise(ok => setTimeout(ok, 3000));
+  const r2 = await attempt();
+  if (r2.netErr) throw r2.netErr;
+  return r2.res;
+}
+
+// Light localStorage cache with TTL. Never stores tokens or full result texts.
+const qmCache = {
+  get(key, maxAgeMs) {
+    try {
+      const o = JSON.parse(localStorage.getItem("qm_c_" + key) || "null");
+      if (!o || (maxAgeMs && Date.now() - o.t > maxAgeMs)) return null;
+      return o.v;
+    } catch (e) { return null; }
+  },
+  set(key, v) { try { localStorage.setItem("qm_c_" + key, JSON.stringify({ t: Date.now(), v })); } catch (e) {} },
+  del(key) { try { localStorage.removeItem("qm_c_" + key); } catch (e) {} }
+};
+
+// ---------- V4.6 P2: Listing Kit parsing + CSV export ----------
+const KIT_KEYS = ["TITLE", "DESCRIPTION", "BULLETS", "SEO_TITLE", "SEO_DESCRIPTION", "AD_FACEBOOK", "AD_INSTAGRAM", "AD_TIKTOK"];
+function parseKit(text) {
+  const re = new RegExp("^\\s*(?:#{1,6}\\s*|\\*\\*)?(" + KIT_KEYS.join("|") + ")(?:\\*\\*)?\\s*:?\\s*$", "i");
+  const out = {}; let cur = null;
+  String(text || "").split(/\r?\n/).forEach(line => {
+    const m = line.match(re);
+    if (m) { cur = m[1].toUpperCase(); out[cur] = []; return; }
+    if (cur) out[cur].push(line);
+  });
+  const clean = (arr) => arr.join("\n").replace(/\*\*/g, "").trim();
+  const kit = {};
+  KIT_KEYS.forEach(k => { if (out[k]) kit[k] = clean(out[k]); });
+  if (!kit.TITLE || !kit.DESCRIPTION) return null;
+  kit.bulletList = (kit.BULLETS || "").split("\n").map(s => s.replace(/^\s*(?:[-*•]|\d+[.)])\s*/, "").trim()).filter(Boolean).slice(0, 8);
+  return kit;
+}
+function formatKit(kit) {
+  const parts = [];
+  KIT_KEYS.forEach(k => {
+    if (!kit[k]) return;
+    const body = k === "BULLETS" ? kit.bulletList.map(b => "• " + b).join("\n") : kit[k];
+    parts.push(t("kitL_" + k) + "\n" + body);
+  });
+  return parts.join("\n\n");
+}
+function csvCell(v) {
+  let s = String(v == null ? "" : v);
+  if (/^[=+@\t\r]/.test(s)) s = " " + s;           // spreadsheet formula-injection guard
+  return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+function kitSlug(name) {
+  return String(name || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "product";
+}
+function escHtml(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+function buildKitCsv(kit, fmt, productName) {
+  const bl = kit.bulletList || [];
+  const ul = bl.length ? "<ul>" + bl.map(b => "<li>" + escHtml(b) + "</li>").join("") + "</ul>" : "";
+  let head, row;
+  if (fmt === "shopify") {
+    head = ["Handle", "Title", "Body (HTML)", "Vendor", "Tags", "Published", "SEO Title", "SEO Description", "Status"];
+    row = [kitSlug(productName), kit.TITLE, "<p>" + escHtml(kit.DESCRIPTION) + "</p>" + ul, "", "", "FALSE", kit.SEO_TITLE || "", kit.SEO_DESCRIPTION || "", "draft"];
+  } else if (fmt === "woo") {
+    head = ["Name", "Published", "Short description", "Description"];
+    row = [kit.TITLE, "-1", ul, "<p>" + escHtml(kit.DESCRIPTION) + "</p>"];
+  } else {
+    head = ["Product name", "Title", "Description", "Bullet 1", "Bullet 2", "Bullet 3", "Bullet 4", "Bullet 5", "SEO title", "SEO description", "Facebook hook", "Instagram hook", "TikTok hook"];
+    row = [productName, kit.TITLE, kit.DESCRIPTION, bl[0] || "", bl[1] || "", bl[2] || "", bl[3] || "", bl[4] || "", kit.SEO_TITLE || "", kit.SEO_DESCRIPTION || "", kit.AD_FACEBOOK || "", kit.AD_INSTAGRAM || "", kit.AD_TIKTOK || ""];
+  }
+  return "\ufeff" + head.map(csvCell).join(",") + "\r\n" + row.map(csvCell).join(",") + "\r\n";
+}
+function buildKitExport(kit) {
+  const wrap = document.createElement("div");
+  wrap.className = "kit-export";
+  const sel = document.createElement("select");
+  sel.className = "sel"; sel.setAttribute("aria-label", t("csvFormatLabel"));
+  [["shopify", "Shopify"], ["woo", "WooCommerce"], ["generic", t("csvGeneric")]].forEach(([v, l]) => {
+    const o = document.createElement("option"); o.value = v; o.textContent = l; sel.appendChild(o);
+  });
+  const btn = document.createElement("button");
+  btn.type = "button"; btn.className = "btn btn-w btn-sm"; btn.textContent = t("csvBtn");
+  btn.onclick = () => {
+    const name = ($("plName").value || "").trim();
+    const blob = new Blob([buildKitCsv(kit, sel.value, name)], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "querymix-" + kitSlug(name) + "-" + sel.value + ".csv";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  };
+  const note = document.createElement("small");
+  note.textContent = t("csvNote");
+  wrap.append(sel, btn, note);
+  return wrap;
+}
+
+// ---------- V4.6 P2: Brand Voice (localStorage only) ----------
+const BV_KEY = "qm_brand_voice";
+function loadBrandVoice() { try { return JSON.parse(localStorage.getItem(BV_KEY) || "null"); } catch (e) { return null; } }
+function brandVoicePromptLine() {
+  const bv = loadBrandVoice();
+  if (!bv || !bv.apply) return "";
+  const bits = [];
+  if (bv.tone) bits.push("tone: " + bv.tone);
+  if (bv.use) bits.push("words or phrases to prefer: " + bv.use);
+  if (bv.avoid) bits.push("words or phrases to avoid: " + bv.avoid);
+  if (bv.notes) bits.push("notes: " + bv.notes);
+  if (!bits.length) return "";
+  return `\nBrand voice (writing style only; it is NOT a source of product facts): ${bits.join("; ")}.\n`;
+}
+
+// ---------- V4.6 P2: pure-JS CSV statistics (computed in the browser, interpreted by the LLM) ----------
+function parseDelimited(raw, maxRows) {
+  const first = raw.split(/\r?\n/, 1)[0] || "";
+  const counts = { ",": 0, ";": 0, "\t": 0, "|": 0 };
+  for (const ch of first) if (ch in counts) counts[ch]++;
+  const best = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+  const delim = best[1] > 0 ? best[0] : ",";
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < raw.length && rows.length < maxRows; i++) {
+    const c = raw[i];
+    if (q) {
+      if (c === '"') { if (raw[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c;
+    } else if (c === '"' && cell === "") q = true;
+    else if (c === delim) { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && raw[i + 1] === "\n") i++;
+      row.push(cell); cell = ""; rows.push(row); row = [];
+    } else cell += c;
+  }
+  if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
+  return rows.filter(r => r.some(x => String(x).trim() !== ""));
+}
+const NUM_RE = /^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i;
+const NULL_RE = /^(|null|na|n\/a|nan|none|-)$/i;
+function fmtNum(x) { return Number.isFinite(x) ? String(Number(x.toPrecision(10))) : String(x); }
+function computeCsvStats(raw) {
+  const all = parseDelimited(raw, 50001);
+  if (all.length < 2) return null;
+  const truncated = all.length > 50000;
+  const rowsAll = truncated ? all.slice(0, 50000) : all;
+  const width = Math.max(...rowsAll.slice(0, 200).map(r => r.length));
+  if (width < 1 || width > 200) return null;
+  const hasHeader = rowsAll[0].every(c => !NUM_RE.test(String(c).trim()));
+  const names = hasHeader ? rowsAll[0].map((c, i) => String(c).trim() || "col" + (i + 1)) : Array.from({ length: width }, (_, i) => "col" + (i + 1));
+  const body = hasHeader ? rowsAll.slice(1) : rowsAll;
+  const cols = [];
+  for (let i = 0; i < Math.min(width, 40); i++) {
+    const vals = body.map(r => String(r[i] == null ? "" : r[i]).trim());
+    const nonNull = vals.filter(v => !NULL_RE.test(v));
+    const nulls = vals.length - nonNull.length;
+    const nums = nonNull.filter(v => NUM_RE.test(v)).map(Number);
+    const col = { name: names[i] || "col" + (i + 1), nulls, count: nonNull.length };
+    if (nonNull.length && nums.length / nonNull.length >= 0.9) {
+      const s = nums.slice().sort((a, b) => a - b);
+      const sum = nums.reduce((a, b) => a + b, 0);
+      col.type = "number"; col.sum = sum; col.mean = sum / nums.length; col.min = s[0]; col.max = s[s.length - 1];
+      col.median = s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2;
+    } else {
+      col.type = "text";
+      const freq = new Map();
+      nonNull.forEach(v => freq.set(v, (freq.get(v) || 0) + 1));
+      col.unique = freq.size;
+      col.top = [...freq.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([v, n]) => v.slice(0, 40) + " (" + n + ")");
+    }
+    cols.push(col);
+  }
+  return { rows: body.length, cols, hasHeader, truncated, columnsShown: cols.length, columnsTotal: width };
+}
+function statsToText(st) {
+  const lines = [`Rows (excluding header): ${st.rows}; columns: ${st.columnsTotal}; header detected: ${st.hasHeader ? "yes" : "no"}${st.truncated ? "; only the first 50000 rows were counted" : ""}.`];
+  st.cols.forEach(c => {
+    if (c.type === "number") lines.push(`- ${c.name} [number]: count=${c.count}, nulls=${c.nulls}, sum=${fmtNum(c.sum)}, mean=${fmtNum(c.mean)}, median=${fmtNum(c.median)}, min=${fmtNum(c.min)}, max=${fmtNum(c.max)}`);
+    else lines.push(`- ${c.name} [text]: count=${c.count}, nulls=${c.nulls}, unique=${c.unique}, most frequent: ${c.top.join("; ") || "n/a"}`);
+  });
+  if (st.columnsTotal > st.columnsShown) lines.push(`(Only the first ${st.columnsShown} columns are summarized.)`);
+  return lines.join("\n");
+}
+function renderStatsBox(st) {
+  const box = $("dataStats");
+  box.replaceChildren();
+  if (!st) { box.classList.add("hidden"); return; }
+  const h = document.createElement("strong"); h.textContent = t("statsTitle", st.rows, st.columnsTotal);
+  const wrap = document.createElement("div"); wrap.className = "stats-scroll";
+  const tb = document.createElement("table");
+  const hr = tb.createTHead().insertRow();
+  ["statsCol", "statsType", "statsNulls", "statsSum", "statsMean", "statsMin", "statsMax"].forEach(k => { const th = document.createElement("th"); th.textContent = t(k); hr.appendChild(th); });
+  const bd = tb.createTBody();
+  st.cols.forEach(c => {
+    const r = bd.insertRow();
+    const vals = c.type === "number" ? [c.name, t("statsNumber"), c.nulls, fmtNum(c.sum), fmtNum(c.mean), fmtNum(c.min), fmtNum(c.max)] : [c.name, t("statsText"), c.nulls, "", "", "", ""];
+    vals.forEach(v => { r.insertCell().textContent = v; });
+  });
+  wrap.appendChild(tb);
+  const note = document.createElement("small"); note.textContent = t("statsNote");
+  box.append(h, wrap, note);
+  box.classList.remove("hidden");
 }
 
 let pdfJsPromise = null;
@@ -1550,7 +2032,7 @@ bindFile("dataFile", "dataText");
 bindFile("sumFile", "sumText");
 
 // يرسل نفس الطلب لكل النماذج المختارة، واحداً تلو الآخر (كما كان سابقاً)
-async function runOnModels(prompt, resultsEl, btn, noteText) {
+async function runOnModels(prompt, resultsEl, btn, noteText, opts = {}) {
   const limitBanner = $("limitBanner");
   limitBanner.classList.add("hidden");
   resultsEl.innerHTML = "";
@@ -1605,16 +2087,24 @@ async function runOnModels(prompt, resultsEl, btn, noteText) {
   // كل نموذج كيخدم بوحدو وفنفس الوقت: فشل واحد ما كيوقفش الباقي، والمقارنة كتسالي أسرع
   let expired = false;
   const runOne = async (m) => {
-    const { card, meta, body, copy, share, save, startedAt } = cards.get(m.id);
+    const c = cards.get(m.id);
+    const { card, meta, body, copy, share, save } = c;
+    const startedAt = performance.now();
+    // reset the card (also used when the user presses Retry after a timeout)
+    card.classList.remove("failed", "done"); card.classList.add("loading");
+    body.classList.add("muted"); body.textContent = t("working");
+    meta.innerHTML = `<span class="res-dot"></span><span>${t("responseWorking")}</span>`;
+    card.querySelectorAll(".retry-btn,.kit-export").forEach(x => x.remove());
+    const wakeTimer = setTimeout(() => { body.textContent = t("wakingMsg"); }, 8000);
     try {
-      const res = await fetchWithTimeout(BACKEND_URL + "/api/chat", {
+      const res = await fetchWithRetry(BACKEND_URL + "/api/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           "Authorization": "Bearer " + token
         },
         body: JSON.stringify({ model: m.id, prompt })
-      }, 60000);
+      }, 60000, () => { body.textContent = t("wakingMsg"); });
       const data = await res.json();
 
       if (res.status === 401) { if (!expired) { expired = true; sessionExpired(); } return; }
@@ -1643,7 +2133,9 @@ async function runOnModels(prompt, resultsEl, btn, noteText) {
         card.classList.remove("loading"); card.classList.add("failed");
         meta.innerHTML = `<span class="res-dot"></span><span>${t("responseFailed")}</span>`;
       } else {
-        body.textContent = data.text;
+        let shown = data.text, kitObj = null;
+        if (opts.kit) { kitObj = parseKit(data.text); if (kitObj) shown = formatKit(kitObj); }
+        body.textContent = shown;
         body.classList.remove("muted");
         card.classList.remove("loading"); card.classList.add("done");
         meta.innerHTML = `<span class="res-dot"></span><span>${t("responseReady")} · ${t("responseTime", performance.now() - startedAt)}${data.fallback ? " · " + t("fallbackBadge") : ""}</span>`;
@@ -1664,11 +2156,23 @@ async function runOnModels(prompt, resultsEl, btn, noteText) {
           content: data.text,
           model: m.id
         }, save);
+        if (kitObj) card.appendChild(buildKitExport(kitObj));
       }
     } catch (err) {
-      body.textContent = t("connErrorPrefix") + err.message;
+      if (err && err.timeout) {
+        // never auto-retried: the request may already have been counted
+        body.textContent = t("timeoutMsg");
+        const rb = document.createElement("button");
+        rb.type = "button"; rb.className = "btn btn-w btn-sm retry-btn"; rb.textContent = t("retryBtn");
+        rb.onclick = async () => { rb.disabled = true; await runOne(m); refreshUsage(); };
+        card.appendChild(rb);
+      } else {
+        body.textContent = t("connErrorPrefix") + err.message;
+      }
       card.classList.remove("loading"); card.classList.add("failed");
       meta.innerHTML = `<span class="res-dot"></span><span>${t("responseFailed")}</span>`;
+    } finally {
+      clearTimeout(wakeTimer);
     }
   };
   await Promise.all(activeModels.map(runOne));
@@ -1735,12 +2239,18 @@ $("dataRun").onclick = () => {
   if (!raw) { alert(t("emptyDataAlert")); return; }
   const info = describeData(raw);
   const { text, cut } = clip(raw, MAX_DATA_CHARS);
+  let stats = null;
+  try { stats = computeCsvStats(raw); } catch (e) { stats = null; }
+  renderStatsBox(stats);
   const question = $("dataQ").value.trim() ||
     "Describe the dataset, give key statistics, point out notable patterns or anomalies, and finish with 3 actionable insights.";
   const prompt =
-`You are a careful data analyst. The dataset below has about ${info.rows} lines (including a header if present) and about ${info.cols} columns.${cut ? " Only the first part of the data is shown, so say clearly that your findings are based on a partial sample." : ""}
-Task: ${question}
-Rules: use only the data provided; show briefly how you got each number; never invent values; say so if the data is insufficient to answer. Reply in ${LANG_NAMES[currentLang]}.
+`You are a careful data analyst. The dataset below has about ${info.rows} lines (including a header if present) and about ${info.cols} columns.${cut ? (stats ? " Only the first part of the raw data is shown below, but the computed statistics cover the whole dataset." : " Only the first part of the data is shown, so say clearly that your findings are based on a partial sample.") : ""}
+${stats ? `
+Computed statistics (exact values calculated by code in the browser; use them as given, do NOT recalculate them, and focus on interpreting them):
+${statsToText(stats)}
+` : ""}Task: ${question}
+Rules: use only the data provided; ${stats ? "quote the computed statistics for totals, averages, minimums, maximums and null counts, and for any other number show briefly how you got it" : "show briefly how you got each number"}; never invent values; say so if the data is insufficient to answer. Reply in ${LANG_NAMES[currentLang]}.
 
 Data:
 """
@@ -2033,7 +2543,24 @@ function buildProductPrompt() {
     description: "Write a clear product description with a headline, benefits based only on the supplied information, and a call to action.",
     seo: "Create an SEO title, a meta description, a product description and relevant keywords.",
     ad: "Create three marketing ad variations, each with a headline and a call to action.",
-    all: "Create a product description, SEO content (title, meta description, keywords) and three marketing ad variations."
+    all: "Create a product description, SEO content (title, meta description, keywords) and three marketing ad variations.",
+    kit: `Create a complete listing kit using EXACTLY this format. Put each heading on its own line, keep the headings in English exactly as written, and write nothing before the first heading. Write the content under each heading in the requested language, as plain text without markdown, emojis or hashtags.
+## TITLE
+(one product title, at most 70 characters)
+## DESCRIPTION
+(one short paragraph of 2 to 4 sentences)
+## BULLETS
+(exactly 5 lines, each starting with "- ")
+## SEO_TITLE
+(at most 60 characters)
+## SEO_DESCRIPTION
+(at most 155 characters)
+## AD_FACEBOOK
+(one ad hook, at most 125 characters)
+## AD_INSTAGRAM
+(one ad hook, at most 125 characters)
+## AD_TIKTOK
+(one ad hook, at most 100 characters)`
   };
 
   return `You are an ecommerce content specialist.
@@ -2049,7 +2576,7 @@ Target audience: ${audience || "Not specified"}
 Task: ${tasks[task] || tasks.description}
 
 Additional instructions: ${extra || "Use a professional and clear tone."}
-
+${brandVoicePromptLine()}
 IMPORTANT RULES:
 - Use only the supplied product information.
 - Never invent specifications, materials, sizes, guarantees or product benefits.
@@ -2064,10 +2591,48 @@ $("plRun").onclick = () => {
   const name = $("plName").value.trim();
   const features = $("plFeatures").value.trim();
   if (!name || !features) { alert(t("plRequired")); return; }
-  runOnModels(buildProductPrompt(), $("plResults"), $("plRun"), "");
+  runOnModels(buildProductPrompt(), $("plResults"), $("plRun"), "", { kit: $("plTask").value === "kit" });
 };
+
+// ---------- V4.6: Product Lab extras (brand voice, draft, example) ----------
+(function initProductLabExtras() {
+  const bv = loadBrandVoice();
+  const fields = { tone: "bvTone", use: "bvUse", avoid: "bvAvoid", notes: "bvNotes" };
+  if (bv) {
+    Object.entries(fields).forEach(([k, id]) => { $(id).value = bv[k] || ""; });
+    $("bvApply").checked = bv.apply !== false;
+    $("bvBox").open = false;
+  }
+  const status = (key) => { $("bvStatus").textContent = key ? t(key) : ""; };
+  $("bvSave").onclick = () => {
+    const o = { apply: $("bvApply").checked };
+    Object.entries(fields).forEach(([k, id]) => { o[k] = $(id).value.trim().slice(0, 300); });
+    try { localStorage.setItem(BV_KEY, JSON.stringify(o)); status("bvSaved"); } catch (e) { status("bvSaveFail"); }
+  };
+  $("bvClear").onclick = () => {
+    try { localStorage.removeItem(BV_KEY); } catch (e) {}
+    Object.values(fields).forEach(id => { $(id).value = ""; });
+    $("bvApply").checked = true; status("bvCleared");
+  };
+  $("bvApply").onchange = () => { const cur = loadBrandVoice(); if (cur) { cur.apply = $("bvApply").checked; try { localStorage.setItem(BV_KEY, JSON.stringify(cur)); } catch (e) {} } };
+
+  // draft of the form (kept on this device for 7 days; cleared on logout)
+  const dIds = ["plName", "plFeatures", "plAudience", "plLanguage", "plTask", "plExtra"];
+  const draft = qmCache.get("pl_draft", 7 * 24 * 3600 * 1000);
+  if (draft) dIds.forEach(id => { if (draft[id] != null && !$(id).value) $(id).value = draft[id]; });
+  let dt = null;
+  const saveDraft = () => { clearTimeout(dt); dt = setTimeout(() => { const o = {}; dIds.forEach(id => { o[id] = $(id).value; }); qmCache.set("pl_draft", o); }, 600); };
+  dIds.forEach(id => { $(id).addEventListener("input", saveDraft); $(id).addEventListener("change", saveDraft); });
+
+  $("plExample").onclick = () => {
+    $("plName").value = t("exName"); $("plFeatures").value = t("exFeatures"); $("plAudience").value = t("exAudience");
+    $("plLanguage").value = currentLang; $("plTask").value = "kit"; saveDraft();
+  };
+})();
 $("navProductLab").addEventListener("click", () => setTool("productLab"));
 $("heroPlBadge").addEventListener("click", () => setTool("productLab"));
+$("heroCta1Link").addEventListener("click", () => setTool("productLab"));
+$("showcaseCta").addEventListener("click", () => setTool("productLab"));
 $("plSecBtn").addEventListener("click", () => { setTool("productLab"); $("tools").scrollIntoView(); });
 
 
