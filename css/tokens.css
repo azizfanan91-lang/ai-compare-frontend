@@ -1,26 +1,33 @@
-/* QueryMix — design tokens (Creative Hybrid Dark) */
+/* QueryMix — design tokens (light theme) */
 :root{
   /* surfaces */
-  --bg:#080D1C; --bg-2:#10182D; --surface:#10182D; --surface-2:#18213C;
-  --glass:rgba(16,24,45,.72); --line:rgba(169,177,214,.22); --line-strong:rgba(169,177,214,.4);
-  /* text */
-  --text:#F8FAFC; --muted:#A7B1C5;
-  /* brand */
-  --violet:#8B5CF6; --violet-d:#6D44E0; --violet-300:#A78BFA; /* #8B5CF6 for accents/glow; --violet-d (darker) for filled buttons: white text keeps AA contrast */
-  --cyan:#22D3EE; --blue:#3B82F6;
-  --brand:linear-gradient(135deg,#7C4DEB 0%,#6038D8 100%);
-  --brand-soft:linear-gradient(135deg,rgba(139,92,246,.22),rgba(34,211,238,.12));
-  /* light surface (selective, readability) */
-  --light:#F6F7FF; --ink:#12172E; --ink-muted:#464E78; --light-line:#D5D9F0;
-  /* status */
-  --ok:#34D399; --err:#FB7185; --warn:#FBBF24;
-  --ok-ink:#0B6B45; --err-ink:#B4233F;
+  --bg:#F6F7FB; --bg-2:#FFFFFF; --surface:#FFFFFF; --surface-2:#EEF1F8;
+  --glass:rgba(255,255,255,.78); --line:#E3E6F1; --line-strong:#C9CFE2;
+  --nav-bg:rgba(255,255,255,.88); --float-bg:#FFFFFF; --panel-soft:#F2F4FA; --field-bg:#FFFFFF;
+  --card-grad:linear-gradient(180deg,#FFFFFF,#FAFBFF);
+  --card-grad-hot:linear-gradient(180deg,rgba(124,58,237,.08),#FFFFFF);
+  /* neutral overlays (light-mode counterparts of the old white-on-dark tints) */
+  --tint-1:rgba(18,23,46,.03); --tint-2:rgba(18,23,46,.045); --tint-3:rgba(18,23,46,.06); --tint-4:rgba(18,23,46,.09);
+  /* text: --text 16.5:1 on --bg, --muted 5.8:1 */
+  --text:#131829; --muted:#556080;
+  /* brand — violet stays the brand colour; --accent is the AA-safe violet for text/links on light */
+  --violet:#7C3AED; --violet-d:#6D28D9; --violet-300:#8B5CF6;
+  --accent:#6B21C8; --accent-soft:rgba(124,58,237,.10); /* 7.8:1 on white */
+  --cyan:#22D3EE; --cyan-ink:#0B6C82; --blue:#2563EB; /* --cyan-ink 6.0:1 for cyan text/links */
+  --brand:linear-gradient(135deg,#7C4DEB 0%,#6038D8 100%); /* white text: 5.7:1 -> 6.9:1 */
+  --brand-soft:linear-gradient(135deg,rgba(124,58,237,.10),rgba(6,182,212,.08));
+  --brand-soft-strong:linear-gradient(135deg,rgba(124,58,237,.16),rgba(6,182,212,.10));
+  /* light surface used by result cards and the hero demo */
+  --light:#FFFFFF; --ink:#131829; --ink-muted:#4E5675; --light-line:#E3E6F1;
+  /* status: base value for fills, *-ink for text (all >= 4.5:1 on white) */
+  --ok:#047857; --err:#E11D48; --warn:#B45309;
+  --ok-ink:#065F46; --err-ink:#B4233F; --warn-ink:#92400E;
   /* focus */
-  --focus:#22D3EE;
+  --focus:#6D28D9;
   /* shape */
   --r-sm:10px; --r-md:14px; --r-lg:20px; --r-xl:26px;
-  --shadow:0 12px 32px rgba(3,6,20,.45);
-  --shadow-sm:0 4px 14px rgba(3,6,20,.35);
+  --shadow:0 12px 32px rgba(18,23,46,.10);
+  --shadow-sm:0 4px 14px rgba(18,23,46,.07);
   --header-h:64px;
   --gutter:20px;
   --maxw:1180px;
