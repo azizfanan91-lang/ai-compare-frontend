@@ -1301,6 +1301,21 @@ function renderPreviewModelChips() {
     box.appendChild(chip);
   });
 }
+// السيرفر كيزيد جملة عربية ثابتة ملي يكون النموذج المطلوب مشغول (withFallbackNote فـ chatRoutes.js).
+// كنعوضوها بجملة بلغة الواجهة قبل العرض، باش ما تبانش مكسورة فـ الإنجليزية والفرنسية.
+// إلا ولا السيرفر كيترجمها بوحدو، المطابقة ما غاديش تلقى شي حاجة وكتسكت.
+const FALLBACK_NOTE_RE = /—\s*ملاحظة:\s*النموذج المطلوب\s*([\s\S]*?)\s*كان مشغولا[،,]?\s*وهاد الجواب جاء من نموذج بديل\s*([\s\S]*?)\s*\.?\s*$/;
+function localizeFallbackNote(text) {
+  if (typeof text !== "string" || currentLang === "ar" || text.indexOf("ملاحظة") === -1) return text;
+  const m = text.match(FALLBACK_NOTE_RE);
+  if (!m) return text;
+  const clean = (s) => s.replace(/[\u2066\u2067\u2068\u2069\u200e\u200f]/g, "").replace(/[.\s]+$/, "").trim();
+  const wanted = clean(m[1]), used = clean(m[2]);
+  const note = currentLang === "fr"
+    ? `\n\n— Remarque : le modèle choisi (${wanted}) était occupé ; cette réponse vient donc d'un modèle de secours (${used}).`
+    : `\n\n— Note: the model you picked (${wanted}) was busy, so this answer came from a fallback model (${used}).`;
+  return text.slice(0, m.index).replace(/[\s—]+$/, "") + note;
+}
 function addShareButton(button, getText) {
   button.onclick = async () => {
     const text = getText();
@@ -1313,16 +1328,17 @@ function addShareButton(button, getText) {
 function renderPreviewResults(results) {
   const box = $('previewResults'); box.innerHTML = '';
   results.forEach(item => {
+    const shown = localizeFallbackNote(item.text);
     const card = document.createElement('div'); card.className = 'res';
     const head = document.createElement('div'); head.className = 'res-head';
     const title = document.createElement('h4'); title.textContent = previewLabel(item.model);
     const actions = document.createElement('div'); actions.style.display = 'flex'; actions.style.gap = '6px';
     const copy = document.createElement('button'); copy.className = 'copy'; copy.type = 'button'; copy.textContent = t('copyBtn');
-    copy.onclick = async () => { try { await navigator.clipboard.writeText(item.text); copy.textContent = t('copiedBtn'); setTimeout(() => copy.textContent = t('copyBtn'), 1500); } catch (e) {} };
+    copy.onclick = async () => { try { await navigator.clipboard.writeText(shown); copy.textContent = t('copiedBtn'); setTimeout(() => copy.textContent = t('copyBtn'), 1500); } catch (e) {} };
     const share = document.createElement('button'); share.className = 'share'; share.type = 'button'; share.textContent = t('shareBtn');
-    addShareButton(share, () => `${previewLabel(item.model)}\n\n${item.text}\n\n— QueryMix`);
+    addShareButton(share, () => `${previewLabel(item.model)}\n\n${shown}\n\n— QueryMix`);
     actions.append(copy, share); head.append(title, actions);
-    const body = document.createElement('div'); body.className = 'body'; body.textContent = item.text;
+    const body = document.createElement('div'); body.className = 'body'; body.textContent = shown;
     card.append(head, body); box.appendChild(card);
   });
 }
@@ -2148,13 +2164,14 @@ async function runOnModels(prompt, resultsEl, btn, noteText, opts = {}) {
       } else {
         let shown = data.text, kitObj = null;
         if (opts.kit) { kitObj = parseKit(data.text); if (kitObj) shown = formatKit(kitObj); }
+        shown = localizeFallbackNote(shown);
         body.textContent = shown;
         body.classList.remove("muted");
         card.classList.remove("loading"); card.classList.add("done");
         meta.innerHTML = `<span class="res-dot"></span><span>${t("responseReady")} · ${t("responseTime", performance.now() - startedAt)}${data.fallback ? " · " + t("fallbackBadge") : ""}</span>`;
         copy.classList.remove("hidden");
         share.classList.remove("hidden");
-        addShareButton(share, () => `${m.label}\n\n${data.text}\n\n— QueryMix`);
+        addShareButton(share, () => `${m.label}\n\n${localizeFallbackNote(data.text)}\n\n— QueryMix`);
         copy.onclick = async () => {
           try {
             await navigator.clipboard.writeText(body.textContent);
