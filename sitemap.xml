@@ -2,15 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://usequerymix.com/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://usequerymix.com/ai-model-comparison/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://usequerymix.com/ai-product-description-generator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-product-description-generator/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/generateur-description-produit/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/product-description-generator/"/>
@@ -18,7 +14,7 @@
   </url>
   <url>
     <loc>https://usequerymix.com/fr/generateur-description-produit/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-product-description-generator/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/generateur-description-produit/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/product-description-generator/"/>
@@ -26,18 +22,138 @@
   </url>
   <url>
     <loc>https://usequerymix.com/ar/product-description-generator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-product-description-generator/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/generateur-description-produit/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/product-description-generator/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-product-description-generator/"/>
   </url>
   <url>
+    <loc>https://usequerymix.com/ai-model-comparison/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-model-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/comparaison-modeles-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-model-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-model-comparison/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/fr/comparaison-modeles-ia/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-model-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/comparaison-modeles-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-model-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-model-comparison/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ar/ai-model-comparison/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-model-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/comparaison-modeles-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-model-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-model-comparison/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ai-csv-analysis/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-csv-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/analyse-csv-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-csv-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-csv-analysis/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/fr/analyse-csv-ia/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-csv-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/analyse-csv-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-csv-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-csv-analysis/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ar/ai-csv-analysis/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-csv-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/analyse-csv-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-csv-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-csv-analysis/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ai-document-summarizer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-document-summarizer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/resume-document-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-document-summarizer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-document-summarizer/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/fr/resume-document-ia/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-document-summarizer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/resume-document-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-document-summarizer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-document-summarizer/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ar/ai-document-summarizer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-document-summarizer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/resume-document-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-document-summarizer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-document-summarizer/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ai-translator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-translator/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/traducteur-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-translator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-translator/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/fr/traducteur-ia/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-translator/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/traducteur-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-translator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-translator/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ar/ai-translator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-translator/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/traducteur-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-translator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-translator/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ai-writer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-writer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/redacteur-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-writer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-writer/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/fr/redacteur-ia/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-writer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/redacteur-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-writer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-writer/"/>
+  </url>
+  <url>
+    <loc>https://usequerymix.com/ar/ai-writer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usequerymix.com/ai-writer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://usequerymix.com/fr/redacteur-ia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usequerymix.com/ar/ai-writer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usequerymix.com/ai-writer/"/>
+  </url>
+  <url>
     <loc>https://usequerymix.com/privacy.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://usequerymix.com/terms.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
