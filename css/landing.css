@@ -16,3 +16,4 @@
 .lp-crumbs a{display:inline-block;padding:10px 4px}
 .lp table{width:100%;border-collapse:collapse;margin:16px 0}
 .lp th,.lp td{border:1px solid var(--line-strong);padding:10px;text-align:start;vertical-align:top}
+.lp p+p{margin-top:12px}
