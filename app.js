@@ -376,6 +376,8 @@ Object.assign(I18N.ar, {
   plGuestBody: "الحساب الجديد يحصل على 7 أيام مجاناً: 10 محادثات و3 صور يومياً، وكل الأدوات الستة، دون بطاقة بنكية. بعد ذلك Premium بـ 10 دولارات شهرياً.",
   plGuestSampleLabel: "مثال على المخرجات لكوب سيراميك يدوي",
   plGuestCta: "أنشئ حساباً مجانياً",
+  toolPagesTitle: "صفحة لكل أداة", toolPagesSub: "اقرأ كيف تعمل كل أداة، ثم افتحها جاهزة للاستخدام.",
+  tpPl: "مولّد أوصاف المنتجات بالذكاء الاصطناعي", tpCompare: "مقارنة نماذج الذكاء الاصطناعي", tpCsv: "تحليل CSV وExcel بالذكاء الاصطناعي", tpSum: "تلخيص المستندات بالذكاء الاصطناعي", tpTrans: "مترجم بالذكاء الاصطناعي", tpWriter: "كاتب بالذكاء الاصطناعي",
   plSafetyNote: "لا تضف معلومات غير موجودة في مواصفات المنتج. نستعمل ما تدخله فقط ولا نخترع شيئاً.",
   plCostNote: "كل نموذج تختاره قد يُحتسب كعملية استخدام مستقلة ضمن حصتك.",
   plRequired: "يرجى إدخال اسم المنتج ومواصفاته واختيار نموذج واحد على الأقل.",
@@ -401,6 +403,8 @@ Object.assign(I18N.fr, {
   plGuestBody: "Les nouveaux comptes bénéficient de 7 jours gratuits : 10 discussions et 3 images par jour, les six outils, sans carte bancaire. Ensuite, Premium coûte 10 $ par mois.",
   plGuestSampleLabel: "Exemple de résultat pour un mug en céramique fait main",
   plGuestCta: "Créer un compte gratuit",
+  toolPagesTitle: "Une page par outil", toolPagesSub: "Lisez comment chaque outil fonctionne, puis ouvrez-le prêt à l'emploi.",
+  tpPl: "Générateur de descriptions produit", tpCompare: "Comparaison de modèles d'IA", tpCsv: "Analyse CSV et Excel par IA", tpSum: "Résumé de documents par IA", tpTrans: "Traducteur IA", tpWriter: "Rédacteur IA",
   plSafetyNote: "N’inventez aucune caractéristique absente des informations fournies. Nous n’utilisons que ce que vous saisissez.",
   plCostNote: "Chaque modèle choisi peut compter comme une utilisation distincte de votre quota.",
   plRequired: "Veuillez saisir le nom, les caractéristiques et choisir au moins un modèle.",
@@ -426,6 +430,8 @@ Object.assign(I18N.en, {
   plGuestBody: "New accounts get 7 days free: 10 chats and 3 images a day, all six tools, no card needed. After that, Premium is $10 a month.",
   plGuestSampleLabel: "Example output for a handmade ceramic mug",
   plGuestCta: "Create free account",
+  toolPagesTitle: "One page per tool", toolPagesSub: "Read how each tool works, then open it ready to use.",
+  tpPl: "AI product description generator", tpCompare: "AI model comparison", tpCsv: "AI CSV and Excel analysis", tpSum: "AI document summarizer", tpTrans: "AI translator", tpWriter: "AI writer",
   plSafetyNote: "Never add product claims that are not supported by the supplied information. We only use what you enter.",
   plCostNote: "Each model you select may count as a separate use of your quota.",
   plRequired: "Enter the product name and specifications, then select at least one model.",
@@ -850,6 +856,28 @@ Object.assign(I18N.en, {
   billNote: "Annual plan: $96 per year ($8 per month). Coming soon.", billNoteLive: "Annual plan: $96 per year, 20% less than paying monthly.", premPerYear: "/ year"
 });
 
+// صفحات كل أداة (SEO): كل رابط كيتعوّض بلغة الواجهة الحالية
+const TOOL_PAGES = {
+  pl:      { en: "/ai-product-description-generator/", fr: "/fr/generateur-description-produit/", ar: "/ar/product-description-generator/", key: "tpPl" },
+  compare: { en: "/ai-model-comparison/", fr: "/fr/comparaison-modeles-ia/", ar: "/ar/ai-model-comparison/", key: "tpCompare" },
+  csv:     { en: "/ai-csv-analysis/", fr: "/fr/analyse-csv-ia/", ar: "/ar/ai-csv-analysis/", key: "tpCsv" },
+  sum:     { en: "/ai-document-summarizer/", fr: "/fr/resume-document-ia/", ar: "/ar/ai-document-summarizer/", key: "tpSum" },
+  trans:   { en: "/ai-translator/", fr: "/fr/traducteur-ia/", ar: "/ar/ai-translator/", key: "tpTrans" },
+  writer:  { en: "/ai-writer/", fr: "/fr/redacteur-ia/", ar: "/ar/ai-writer/", key: "tpWriter" }
+};
+function renderToolPages() {
+  const box = $("toolPages");
+  if (!box) return;
+  box.querySelectorAll("[data-page]").forEach(a => {
+    const p = TOOL_PAGES[a.dataset.page];
+    if (!p) return;
+    a.href = p[currentLang] || p.en;
+    a.textContent = t(p.key);
+    a.setAttribute("hreflang", currentLang);
+    a.setAttribute("lang", currentLang);
+  });
+}
+
 function setLanguage(lang) {
   if (!I18N[lang]) return;
   currentLang = lang;
@@ -884,6 +912,7 @@ function setLanguage(lang) {
   });
 
   renderAuthMode();
+  renderToolPages();
   updateNav();
   renderUsage();
   renderImgUsage(lastImgUsage);
@@ -2929,4 +2958,23 @@ Object.assign(I18N.en, { imgAltProductLab: "Premium product in a commercial phot
   slots.forEach(mount);
   new MutationObserver(() => slots.forEach(s => { const img = s.querySelector("img"); if (img) setAlt(img, s); }))
     .observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+})();
+
+// ---------- روابط خارجية لكل أداة: /?tool=csv#tools ----------
+// كل صفحة من صفحات الأدوات كتربط هنا، والأداة كتفتح مباشرة.
+(function pickToolFromUrl() {
+  renderToolPages();
+  const key = (new URLSearchParams(location.search).get("tool") || "").toLowerCase();
+  if (!key) return;
+  const map = { productlab: "productLab", pl: "productLab", compare: "edit", edit: "edit",
+                image: "image", data: "data", csv: "data", summary: "summary", summarize: "summary",
+                agents: "agents", translator: "agents", writer: "agents", coder: "agents" };
+  const tool = map[key];
+  if (!tool) return;
+  setTool(tool);
+  if (["translator", "writer", "coder"].includes(key) && $("agentSel")) {
+    renderAgents();
+    $("agentSel").value = key;
+    renderAgents();
+  }
 })();
