@@ -7,7 +7,9 @@ main,main.wrap{padding-top:var(--header-h)}
 .nav-in{max-width:var(--maxw);margin:0 auto;height:100%;padding:0 var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:12px}
 .logo{font-family:var(--display);font-size:24px;font-weight:900;display:flex;gap:6px;align-items:baseline;direction:ltr;flex:none}
 .logo b{background:linear-gradient(120deg,#7C3AED,#0B6C82);-webkit-background-clip:text;background-clip:text;color:transparent}
-.links{display:flex;gap:6px;font-weight:600;font-size:15px}
+.links{display:flex;gap:6px;font-weight:600;font-size:15px;flex-wrap:nowrap;min-width:0}
+.links a{white-space:nowrap}
+.nav-in{flex-wrap:nowrap}
 .links a{padding:8px 12px;border-radius:10px;color:var(--muted);min-height:40px;display:inline-flex;align-items:center}
 .links a:hover{color:var(--text);background:var(--tint-3)}
 .nav-end{display:flex;align-items:center;gap:8px}
@@ -74,7 +76,7 @@ main,main.wrap{padding-top:var(--header-h)}
 .plan h3{font-family:var(--display);font-size:20px;font-weight:800}
 .price{font-family:var(--display);font-size:40px;font-weight:900;margin:8px 0}
 .price small{font-size:16px;color:var(--muted);font-weight:500;font-family:var(--font)}
-.plan ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px;color:var(--muted);flex:1}
+.plan ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px;color:var(--muted);flex:0 1 auto;margin-bottom:auto}
 .plan li::before{content:"✓";color:var(--ok-ink);font-weight:700;margin-inline-end:8px}
 .plan .btn{width:100%}
 
@@ -233,3 +235,23 @@ body{background:radial-gradient(900px 500px at 85% -5%,rgba(124,58,237,.10),tran
 .tool-pages-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;margin:20px 0 0}
 .tool-pages-list a{display:block;padding:13px 15px;border:1px solid rgba(17,24,39,.10);border-radius:var(--r-sm);background:#fff;color:var(--text);text-decoration:none;font-weight:600;box-shadow:var(--shadow-sm)}
 .tool-pages-list a:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ---------- Pricing: disclosure for the activation steps ---------- */
+.pay-steps-wrap{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.pay-steps-wrap summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--muted)}
+.pay-steps-wrap summary:hover{color:var(--text)}
+.pay-steps-wrap .pay-steps{margin-top:10px}
+/* ---------- Answer cards: markdown output ---------- */
+.res .body p{margin:0 0 10px}
+.res .body p:last-child{margin-bottom:0}
+.res .body h5{margin:14px 0 6px;font-size:15px;font-weight:700}
+.res .body ul,.res .body ol{margin:0 0 10px;padding-inline-start:20px}
+.res .body li{margin:2px 0}
+.res .body pre{background:rgba(17,24,39,.05);border-radius:10px;padding:10px;overflow-x:auto;font-size:13px}
+.res .body code{font-family:ui-monospace,Menlo,monospace;font-size:13.5px}
+.res .body .md-table{overflow-x:auto;margin:0 0 10px}
+.res .body table{border-collapse:collapse;width:100%;font-size:13.5px}
+.res .body th,.res .body td{border:1px solid rgba(17,24,39,.12);padding:6px 8px;text-align:start}
+.res .body th{background:rgba(124,58,237,.06);font-weight:700}
+.res .body hr{border:0;border-top:1px solid rgba(17,24,39,.12);margin:12px 0}
+.res-fallback{color:var(--muted);font-weight:600}
