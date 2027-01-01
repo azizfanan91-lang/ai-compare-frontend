@@ -672,7 +672,7 @@
     <div class="plans">
       <div class="plan">
         <h3 data-i18n="freePlan"></h3>
-        <div class="price">0$ <small data-i18n="freePer"></small></div>
+        <div class="price">$0 <small data-i18n="freePer"></small></div>
         <ul><li data-i18n="freeLi1"></li><li data-i18n="freeLi2"></li><li data-i18n="freeLi3"></li></ul>
         <button class="btn btn-w" id="freeBtn" data-i18n="freeBtn"></button>
       </div>
@@ -684,18 +684,21 @@
           <span class="bill-soon" id="billSoon" data-i18n="billSoon">Coming soon</span>
         </div>
         <p class="bill-note" id="billNote" data-i18n="billNote">Annual plan: $96 per year ($8 per month). Coming soon.</p>
-        <div class="price"><span id="premAmount">10$</span> <small id="premPerEl" data-i18n="premPer"></small></div>
+        <div class="price"><span id="premAmount">$10</span> <small id="premPerEl" data-i18n="premPer"></small></div>
         <ul><li data-i18n="premLi1"></li><li data-i18n="premLi2"></li><li data-i18n="premLi3"></li></ul>
 
         <!-- الدفع عبر Gumroad: نفس المنطق القديم -->
         <div class="sub-actions" id="subActions">
-          <ol class="pay-steps" id="payFlow" aria-label="Payment steps">
-            <li id="payStep1" data-s="current"><span class="n" aria-hidden="true">1</span><div><b data-i18n="payStep1T">Pay on Gumroad</b><small data-i18n="payStep1D">Use the same email as your QueryMix account.</small></div></li>
-            <li id="payStep2" data-s="pending"><span class="n" aria-hidden="true">2</span><div><b data-i18n="payStep2T">Activate Premium</b><small data-i18n="payStep2D">After paying, press Verify. Our server confirms the activation, which can take a few minutes.</small></div></li>
-          </ol>
           <a class="btn btn-p" id="subscribeLink" target="_blank" rel="noopener" data-i18n="subscribeLinkText"></a>
           <button type="button" class="btn btn-w" id="checkSubBtn" data-i18n="checkSubText"></button>
           <button type="button" class="btn btn-w hidden" id="subRetryBtn" data-i18n="subRetry"></button>
+          <details class="pay-steps-wrap">
+            <summary data-i18n="payStepsSummary">How activation works</summary>
+            <ol class="pay-steps" id="payFlow" aria-label="Payment steps">
+              <li id="payStep1" data-s="current"><span class="n" aria-hidden="true">1</span><div><b data-i18n="payStep1T">Pay on Gumroad</b><small data-i18n="payStep1D">Use the same email as your QueryMix account.</small></div></li>
+              <li id="payStep2" data-s="pending"><span class="n" aria-hidden="true">2</span><div><b data-i18n="payStep2T">Activate Premium</b><small data-i18n="payStep2D">After paying, press Verify. Our server confirms the activation, which can take a few minutes.</small></div></li>
+            </ol>
+          </details>
         </div>
         <div class="prem-ok hidden" id="premiumOk" data-i18n="premiumLabel"></div>
         <div class="sub-status" id="subscribeStatus" role="status" aria-live="polite"></div>
@@ -823,7 +826,7 @@
   </ul>
 </section>
 
-<footer>© 2026 QueryMix — usequerymix.com<br><a href="ai-model-comparison/" data-i18n="footCompare">AI model comparison</a> &nbsp;|&nbsp; <a href="ai-product-description-generator/" data-i18n="footPL">AI product description generator</a><br><a href="privacy.html">الخصوصية · Privacy</a> &nbsp;|&nbsp; <a href="terms.html">الشروط · Terms</a> &nbsp;|&nbsp; <a href="mailto:support@usequerymix.com">support@usequerymix.com</a></footer>
+<footer>© 2027 QueryMix — usequerymix.com<br><a href="ai-model-comparison/" data-i18n="footCompare">AI model comparison</a> &nbsp;|&nbsp; <a href="ai-product-description-generator/" data-i18n="footPL">AI product description generator</a><br><a href="privacy.html">الخصوصية · Privacy</a> &nbsp;|&nbsp; <a href="terms.html">الشروط · Terms</a> &nbsp;|&nbsp; <a href="mailto:support@usequerymix.com">support@usequerymix.com</a></footer>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
   <div class="box">
@@ -881,7 +884,7 @@
 </div>
 
 <noscript><p style="padding:16px;text-align:center">QueryMix needs JavaScript to run the AI comparison tools. Learn more: <a href="ai-model-comparison/">AI model comparison</a>.</p></noscript>
-<script src="app.js?v=23" defer></script>
+<script src="app.js?v=24" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "458d2ed95f9a41f2aa0a43feeb40d1b5"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

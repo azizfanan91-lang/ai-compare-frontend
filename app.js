@@ -377,6 +377,12 @@ Object.assign(I18N.ar, {
   plGuestSampleLabel: "مثال على المخرجات لكوب سيراميك يدوي",
   plGuestCta: "أنشئ حساباً مجانياً",
   toolPagesTitle: "صفحة لكل أداة", toolPagesSub: "اقرأ كيف تعمل كل أداة، ثم افتحها جاهزة للاستخدام.",
+  fallbackModel: "نموذج آخر", fallbackHeader: (label, used) => `${label} — مشغول، هذه الإجابة من ${used}`,
+  previewEmpty: "اكتب سؤالاً أولاً، ثم شغّل المقارنة.",
+  previewUsedToday: "استعملت مقارنة اليوم المجانية. أنشئ حساباً مجانياً لتحصل على تجربة 7 أيام مع 10 محادثات يومياً.",
+  limitBannerTrial: "انتهت تجربتك المجانية. اشترك في Premium لمتابعة استخدام الأدوات.",
+  limitBannerDaily: "وصلت إلى حد اليوم. عُد غداً، أو اشترك للحصول على المزيد.",
+  providerLimitBanner: "النماذج المجانية مشغولة الآن. أعد المحاولة بعد بضع دقائق.",
   tpPl: "مولّد أوصاف المنتجات بالذكاء الاصطناعي", tpCompare: "مقارنة نماذج الذكاء الاصطناعي", tpCsv: "تحليل CSV وExcel بالذكاء الاصطناعي", tpSum: "تلخيص المستندات بالذكاء الاصطناعي", tpTrans: "مترجم بالذكاء الاصطناعي", tpWriter: "كاتب بالذكاء الاصطناعي",
   plSafetyNote: "لا تضف معلومات غير موجودة في مواصفات المنتج. نستعمل ما تدخله فقط ولا نخترع شيئاً.",
   plCostNote: "كل نموذج تختاره قد يُحتسب كعملية استخدام مستقلة ضمن حصتك.",
@@ -404,6 +410,12 @@ Object.assign(I18N.fr, {
   plGuestSampleLabel: "Exemple de résultat pour un mug en céramique fait main",
   plGuestCta: "Créer un compte gratuit",
   toolPagesTitle: "Une page par outil", toolPagesSub: "Lisez comment chaque outil fonctionne, puis ouvrez-le prêt à l'emploi.",
+  fallbackModel: "un autre modèle", fallbackHeader: (label, used) => `${label} — occupé, cette réponse vient de ${used}`,
+  previewEmpty: "Écrivez d'abord une question, puis lancez la comparaison.",
+  previewUsedToday: "Vous avez utilisé la comparaison gratuite du jour. Créez un compte gratuit pour un essai de 7 jours avec 10 discussions par jour.",
+  limitBannerTrial: "Votre essai gratuit est terminé. Abonnez-vous à Premium pour continuer à utiliser les outils.",
+  limitBannerDaily: "Vous avez atteint la limite du jour. Revenez demain, ou abonnez-vous pour en avoir plus.",
+  providerLimitBanner: "Les modèles gratuits sont occupés en ce moment. Réessayez dans quelques minutes.",
   tpPl: "Générateur de descriptions produit", tpCompare: "Comparaison de modèles d'IA", tpCsv: "Analyse CSV et Excel par IA", tpSum: "Résumé de documents par IA", tpTrans: "Traducteur IA", tpWriter: "Rédacteur IA",
   plSafetyNote: "N’inventez aucune caractéristique absente des informations fournies. Nous n’utilisons que ce que vous saisissez.",
   plCostNote: "Chaque modèle choisi peut compter comme une utilisation distincte de votre quota.",
@@ -431,6 +443,12 @@ Object.assign(I18N.en, {
   plGuestSampleLabel: "Example output for a handmade ceramic mug",
   plGuestCta: "Create free account",
   toolPagesTitle: "One page per tool", toolPagesSub: "Read how each tool works, then open it ready to use.",
+  fallbackModel: "another model", fallbackHeader: (label, used) => `${label} — busy, so this answer comes from ${used}`,
+  previewEmpty: "Write a question first, then run the comparison.",
+  previewUsedToday: "You have used today's free comparison. Create a free account for a 7-day trial with 10 chats a day.",
+  limitBannerTrial: "Your free trial has ended. Subscribe to Premium to keep using the tools.",
+  limitBannerDaily: "You have reached today's limit. Come back tomorrow, or subscribe for more.",
+  providerLimitBanner: "The free models are busy right now. Try again in a few minutes.",
   tpPl: "AI product description generator", tpCompare: "AI model comparison", tpCsv: "AI CSV and Excel analysis", tpSum: "AI document summarizer", tpTrans: "AI translator", tpWriter: "AI writer",
   plSafetyNote: "Never add product claims that are not supported by the supplied information. We only use what you enter.",
   plCostNote: "Each model you select may count as a separate use of your quota.",
@@ -821,6 +839,7 @@ Object.assign(I18N.en, {
 // ---------- V4.6 P3: payment status steps + billing toggle ----------
 Object.assign(I18N.ar, {
   checkSubText: "دفعت؟ تحقق من تفعيل اشتراكي",
+  payStepsSummary: "كيف يعمل التفعيل",
   payStep1T: "ادفع عبر Gumroad", payStep1D: "استخدم نفس البريد الإلكتروني الخاص بحسابك في QueryMix.",
   payStep2T: "فعّل Premium", payStep2D: "بعد الدفع اضغط زر التحقق. يؤكد خادمنا التفعيل، وقد يستغرق ذلك بضع دقائق.",
   payWaiting: "في انتظار تأكيد الدفع. إذا دفعت بالفعل، اضغط زر التحقق.",
@@ -829,10 +848,11 @@ Object.assign(I18N.ar, {
   payHelp2: "قد يستغرق التفعيل بضع دقائق. اضغط زر التحقق مرة أخرى بعد قليل.",
   payHelp3: "ما زالت المشكلة؟ راسلنا مع إيصال Gumroad:",
   billGroup: "فترة الفوترة", billMonthly: "شهري", billAnnual: "سنوي", billSave: "وفّر 20%", billSoon: "قريباً",
-  billNote: "الخطة السنوية: 96$ في السنة (8$ شهرياً). قريباً.", billNoteLive: "الخطة السنوية: 96$ في السنة، وفّر 20% مقارنة بالدفع الشهري.", premPerYear: "/ سنة"
+  billNote: "الخطة السنوية: $96 في السنة ($8 شهرياً).", billNoteLive: "الخطة السنوية: $96 في السنة، وفّر 20% مقارنة بالدفع الشهري.", premPerYear: "/ سنة"
 });
 Object.assign(I18N.fr, {
   checkSubText: "J'ai payé : vérifier mon activation",
+  payStepsSummary: "Comment fonctionne l'activation",
   payStep1T: "Payez sur Gumroad", payStep1D: "Utilisez le même e-mail que votre compte QueryMix.",
   payStep2T: "Activez Premium", payStep2D: "Après le paiement, appuyez sur Vérifier. Notre serveur confirme l'activation, ce qui peut prendre quelques minutes.",
   payWaiting: "En attente de la confirmation du paiement. Si vous avez déjà payé, appuyez sur Vérifier.",
@@ -841,10 +861,11 @@ Object.assign(I18N.fr, {
   payHelp2: "L'activation peut prendre quelques minutes. Appuyez de nouveau sur Vérifier dans un instant.",
   payHelp3: "Toujours bloqué ? Envoyez-nous votre reçu Gumroad :",
   billGroup: "Période de facturation", billMonthly: "Mensuel", billAnnual: "Annuel", billSave: "Économisez 20 %", billSoon: "Bientôt",
-  billNote: "Offre annuelle : 96 $ par an (8 $ par mois). Bientôt disponible.", billNoteLive: "Offre annuelle : 96 $ par an, soit 20 % d'économie par rapport au mensuel.", premPerYear: "/ an"
+  billNote: "Offre annuelle : $96 par an ($8 par mois).", billNoteLive: "Offre annuelle : $96 par an, soit 20 % d'économie par rapport au mensuel.", premPerYear: "/ an"
 });
 Object.assign(I18N.en, {
   checkSubText: "I've paid: verify my activation",
+  payStepsSummary: "How activation works",
   payStep1T: "Pay on Gumroad", payStep1D: "Use the same email as your QueryMix account.",
   payStep2T: "Activate Premium", payStep2D: "After paying, press Verify. Our server confirms the activation, which can take a few minutes.",
   payWaiting: "Waiting for payment confirmation. If you have already paid, press Verify.",
@@ -853,7 +874,7 @@ Object.assign(I18N.en, {
   payHelp2: "Activation can take a few minutes. Press Verify again shortly.",
   payHelp3: "Still stuck? Email us your Gumroad receipt:",
   billGroup: "Billing period", billMonthly: "Monthly", billAnnual: "Annual", billSave: "Save 20%", billSoon: "Coming soon",
-  billNote: "Annual plan: $96 per year ($8 per month). Coming soon.", billNoteLive: "Annual plan: $96 per year, 20% less than paying monthly.", premPerYear: "/ year"
+  billNote: "Annual plan: $96 per year ($8 per month).", billNoteLive: "Annual plan: $96 per year, 20% less than paying monthly.", premPerYear: "/ year"
 });
 
 // صفحات كل أداة (SEO): كل رابط كيتعوّض بلغة الواجهة الحالية
@@ -1309,7 +1330,77 @@ async function loadFreeModels() {
 function previewLabel(id) {
   const found = MODELS.find(m => m.id === id);
   if (found) return found.label;
-  return id === 'openrouter/free' ? 'Auto Free' : id.split('/').pop().replace(/:free$/i, '');
+  if (id === 'openrouter/free') return 'Auto Free';
+  // ما كنعرضوش الـslug الخام: إلا ما عرفناش النموذج كنقولو "نموذج آخر"
+  return t('fallbackModel');
+}
+
+// ---------- عرض آمن لردود النماذج: Markdown مبسط مع تعقيم HTML ----------
+function inlineMd(s) {
+  return s
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener nofollow">$1</a>');
+}
+function renderRichText(src) {
+  const text = String(src == null ? "" : src).replace(/\r\n/g, "\n");
+  const lines = text.split("\n");
+  const out = [];
+  let i = 0, list = null;
+  const para = [];
+  const flushPara = () => { if (para.length) { out.push("<p>" + inlineMd(escHtml(para.join(" "))) + "</p>"); para.length = 0; } };
+  const flushList = () => {
+    if (list) { out.push("<" + list.tag + ">" + list.items.map(x => "<li>" + inlineMd(escHtml(x)) + "</li>").join("") + "</" + list.tag + ">"); list = null; }
+  };
+  while (i < lines.length) {
+    const line = lines[i];
+    if (/^\s*```/.test(line)) {
+      flushPara(); flushList();
+      const buf = []; i++;
+      while (i < lines.length && !/^\s*```\s*$/.test(lines[i])) { buf.push(lines[i]); i++; }
+      i++;
+      out.push("<pre><code>" + escHtml(buf.join("\n")) + "</code></pre>");
+      continue;
+    }
+    if (/\|/.test(line) && i + 1 < lines.length && /^\s*\|?\s*:?-{2,}/.test(lines[i + 1])) {
+      flushPara(); flushList();
+      const cells = (r) => r.replace(/^\s*\|/, "").replace(/\|\s*$/, "").split("|").map(c => c.trim());
+      const head = cells(line);
+      i += 2;
+      const rows = [];
+      while (i < lines.length && /\|/.test(lines[i]) && lines[i].trim() !== "") { rows.push(cells(lines[i])); i++; }
+      out.push("<div class=\"md-table\"><table><thead><tr>" + head.map(h => "<th>" + inlineMd(escHtml(h)) + "</th>").join("") + "</tr></thead><tbody>" +
+        rows.map(r => "<tr>" + r.map(c => "<td>" + inlineMd(escHtml(c)) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>");
+      continue;
+    }
+    const h = line.match(/^\s*(#{1,4})\s+(.*)$/);
+    if (h) { flushPara(); flushList(); out.push("<h5>" + inlineMd(escHtml(h[2].trim())) + "</h5>"); i++; continue; }
+    if (/^\s*([-*_])\1{2,}\s*$/.test(line)) { flushPara(); flushList(); out.push("<hr>"); i++; continue; }
+    const li = line.match(/^\s*(?:[-*+]|\d+[.)])\s+(.*)$/);
+    if (li) {
+      flushPara();
+      const tag = /^\s*\d+[.)]/.test(line) ? "ol" : "ul";
+      if (!list || list.tag !== tag) { flushList(); list = { tag, items: [] }; }
+      list.items.push(li[1]);
+      i++; continue;
+    }
+    if (line.trim() === "") { flushPara(); flushList(); i++; continue; }
+    flushList();
+    para.push(line.trim());
+    i++;
+  }
+  flushPara(); flushList();
+  return out.join("");
+}
+
+// ---------- حد التجربة المجانية: مفتاح واحد بلا لغة ----------
+const PREVIEW_KEY = "qm_preview_used";
+function previewUsedToday() {
+  try { return localStorage.getItem(PREVIEW_KEY) === new Date().toISOString().slice(0, 10); } catch (e) { return false; }
+}
+function markPreviewUsed() {
+  try { localStorage.setItem(PREVIEW_KEY, new Date().toISOString().slice(0, 10)); } catch (e) {}
 }
 function renderPreviewModelChips() {
   const box = $('previewModelChips');
@@ -1335,15 +1426,24 @@ function renderPreviewModelChips() {
 // إلا ولا السيرفر كيترجمها بوحدو، المطابقة ما غاديش تلقى شي حاجة وكتسكت.
 const FALLBACK_NOTE_RE = /—\s*ملاحظة:\s*النموذج المطلوب\s*([\s\S]*?)\s*كان مشغولا[،,]?\s*وهاد الجواب جاء من نموذج بديل\s*([\s\S]*?)\s*\.?\s*$/;
 function localizeFallbackNote(text) {
-  if (typeof text !== "string" || currentLang === "ar" || text.indexOf("ملاحظة") === -1) return text;
+  if (typeof text !== "string" || text.indexOf("ملاحظة") === -1) return text;
   const m = text.match(FALLBACK_NOTE_RE);
   if (!m) return text;
   const clean = (s) => s.replace(/[\u2066\u2067\u2068\u2069\u200e\u200f]/g, "").replace(/[.\s]+$/, "").trim();
-  const wanted = clean(m[1]), used = clean(m[2]);
+  const wanted = previewLabel(clean(m[1])), used = previewLabel(clean(m[2]));
   const note = currentLang === "fr"
     ? `\n\n— Remarque : le modèle choisi (${wanted}) était occupé ; cette réponse vient donc d'un modèle de secours (${used}).`
+    : currentLang === "ar"
+    ? `\n\n— ملاحظة: النموذج المطلوب ${wanted} كان مشغولا، وهاد الجواب جاء من نموذج بديل ${used}.`
     : `\n\n— Note: the model you picked (${wanted}) was busy, so this answer came from a fallback model (${used}).`;
   return text.slice(0, m.index).replace(/[\s—]+$/, "") + note;
+}
+function fallbackInfo(text) {
+  if (typeof text !== "string") return null;
+  const m = text.match(FALLBACK_NOTE_RE);
+  if (!m) return null;
+  const clean = (s) => s.replace(/[\u2066\u2067\u2068\u2069\u200e\u200f]/g, "").replace(/[.\s]+$/, "").trim();
+  return { wanted: clean(m[1]), used: clean(m[2]), usedLabel: previewLabel(clean(m[2])) };
 }
 function addShareButton(button, getText) {
   button.onclick = async () => {
@@ -1358,30 +1458,40 @@ function renderPreviewResults(results) {
   const box = $('previewResults'); box.innerHTML = '';
   results.forEach(item => {
     const shown = localizeFallbackNote(item.text);
+    const fb = fallbackInfo(item.text);
     const card = document.createElement('div'); card.className = 'res';
     const head = document.createElement('div'); head.className = 'res-head';
-    const title = document.createElement('h4'); title.textContent = previewLabel(item.model);
+    const title = document.createElement('h4');
+    title.textContent = fb ? t('fallbackHeader', previewLabel(item.model), fb.usedLabel) : previewLabel(item.model);
+    if (fb) title.classList.add('res-fallback');
     const actions = document.createElement('div'); actions.style.display = 'flex'; actions.style.gap = '6px';
     const copy = document.createElement('button'); copy.className = 'copy'; copy.type = 'button'; copy.textContent = t('copyBtn');
     copy.onclick = async () => { try { await navigator.clipboard.writeText(shown); copy.textContent = t('copiedBtn'); setTimeout(() => copy.textContent = t('copyBtn'), 1500); } catch (e) {} };
     const share = document.createElement('button'); share.className = 'share'; share.type = 'button'; share.textContent = t('shareBtn');
     addShareButton(share, () => `${previewLabel(item.model)}\n\n${shown}\n\n— QueryMix`);
     actions.append(copy, share); head.append(title, actions);
-    const body = document.createElement('div'); body.className = 'body'; body.textContent = shown;
+    const body = document.createElement('div'); body.className = 'body'; body.innerHTML = renderRichText(shown);
     card.append(head, body); box.appendChild(card);
   });
 }
 $('previewSignupBtn').onclick = () => openAuth(true);
+function previewMessage(key) {
+  const pr = $('previewResults');
+  pr.innerHTML = `<div class="banner" style="grid-column:1/-1">${t(key)}</div>`;
+  $('previewGate').classList.remove('hidden');
+}
 $('previewRun').onclick = async () => {
   const prompt = $('previewPrompt').value.trim();
-  if (!prompt) { $('previewPrompt').focus(); return; }
+  if (!prompt) { previewMessage('previewEmpty'); $('previewPrompt').focus(); return; }
+  if (previewUsedToday()) { previewMessage('previewUsedToday'); return; }
   const button = $('previewRun'); button.disabled = true; button.textContent = t('working');
   $('previewResults').innerHTML = `<div class="muted" style="grid-column:1/-1">${t('working')}</div>`;
   try {
     const res = await fetchWithRetry(BACKEND_URL + '/api/preview', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ prompt, models:[...previewSelectedModels] }) }, 90000, () => { $('previewResults').innerHTML = `<div class="muted" style="grid-column:1/-1">${t('wakingMsg')}</div>`; });
     const data = await res.json();
-    if (res.status === 429 && data.preview_used) { openAuth(true); throw new Error(data.error); }
+    if (res.status === 429 && data.preview_used) { markPreviewUsed(); previewMessage('previewUsedToday'); button.textContent = t('previewRun'); button.disabled = false; return; }
     if (!res.ok) throw new Error(data.error || t('genericError'));
+    markPreviewUsed();
     renderPreviewResults(data.results || []);
     $('previewGate').classList.remove('hidden');
     button.textContent = t('previewRun');
@@ -1666,7 +1776,7 @@ function applyBilling(mode, silent) {
   const ann = billing === "annual";
   $("billMonthly").setAttribute("aria-pressed", String(!ann)); $("billMonthly").classList.toggle("on", !ann);
   $("billAnnual").setAttribute("aria-pressed", String(ann)); $("billAnnual").classList.toggle("on", ann);
-  $("premAmount").textContent = ann ? "96$" : "10$";
+  $("premAmount").textContent = ann ? "$96" : "$10";
   $("premPerEl").dataset.i18n = ann ? "premPerYear" : "premPer";
   $("premPerEl").textContent = t(ann ? "premPerYear" : "premPer");
   $("billNote").dataset.i18n = annualEnabled() ? "billNoteLive" : "billNote";
@@ -2171,7 +2281,7 @@ async function runOnModels(prompt, resultsEl, btn, noteText, opts = {}) {
         body.textContent = t("limitReachedShort");
         card.classList.remove("loading"); card.classList.add("failed");
         meta.innerHTML = `<span class="res-dot"></span><span>${t("responseFailed")}</span>`;
-        limitBanner.textContent = data.error;
+        limitBanner.textContent = t(data.trial_ended ? "limitBannerTrial" : "limitBannerDaily");
         limitBanner.classList.remove("hidden");
         return;
       }
@@ -2181,7 +2291,7 @@ async function runOnModels(prompt, resultsEl, btn, noteText, opts = {}) {
         body.textContent = t("providerLimitShort");
         card.classList.remove("loading"); card.classList.add("failed");
         meta.innerHTML = `<span class="res-dot"></span><span>${t("responseFailed")}</span>`;
-        limitBanner.textContent = data.error;
+        limitBanner.textContent = t("providerLimitBanner");
         limitBanner.classList.remove("hidden");
         return;
       }
@@ -2194,9 +2304,13 @@ async function runOnModels(prompt, resultsEl, btn, noteText, opts = {}) {
         let shown = data.text, kitObj = null;
         if (opts.kit) { kitObj = parseKit(data.text); if (kitObj) shown = formatKit(kitObj); }
         shown = localizeFallbackNote(shown);
-        body.textContent = shown;
+        body.innerHTML = renderRichText(shown);
         body.classList.remove("muted");
         card.classList.remove("loading"); card.classList.add("done");
+        if (data.fallback) {
+          const hd = card.querySelector("h4");
+          if (hd) { hd.textContent = t("fallbackHeader", m.label, data.model_used || t("fallbackModel")); hd.classList.add("res-fallback"); }
+        }
         meta.innerHTML = `<span class="res-dot"></span><span>${t("responseReady")} · ${t("responseTime", performance.now() - startedAt)}${data.fallback ? " · " + t("fallbackBadge") : ""}</span>`;
         copy.classList.remove("hidden");
         share.classList.remove("hidden");
