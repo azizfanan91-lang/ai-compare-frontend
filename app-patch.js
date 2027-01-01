@@ -14,7 +14,20 @@
     return text.slice(0, i).replace(/[\s\u2066-\u2069\u200e\u200f]+$/, "");
   };
 
-  // 2. A message already on screen follows a language switch immediately, instead of
+  // 2. The fallback note names the model that answered with its display name ("Nemotron 3.5
+  //    Lightning"), not its id, so previewLabel would call it "another model" in the header.
+  //    Keep a name that is already a name.
+  var origPreviewLabel = window.previewLabel;
+  if (typeof origPreviewLabel === "function") {
+    window.previewLabel = function (id) {
+      var label = origPreviewLabel.apply(this, arguments);
+      if (label === window.t("fallbackModel") && typeof id === "string" &&
+          id.indexOf("/") === -1 && id.indexOf(":") === -1 && /^[A-Z0-9]/.test(id)) return id;
+      return label;
+    };
+  }
+
+  // 3. A message already on screen follows a language switch immediately, instead of
   //    staying in the old language until the visitor presses the button again.
   //    Remember which key produced each message the app has rendered.
   var seen = {};
