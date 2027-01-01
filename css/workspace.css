@@ -48,7 +48,7 @@
 .res-meta{display:flex;align-items:center;gap:8px;color:var(--ink-muted);font-size:12px;margin:-3px 0 10px}
 .res-dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);display:inline-block}
 .res.done .res-dot{background:#0E9F6E}.res.failed .res-dot{background:var(--err-ink)}
-.res .body{white-space:pre-wrap;font-size:15px;line-height:1.75;max-height:460px;overflow:auto}
+.res .body{font-size:15px;line-height:1.75}
 .res .body.muted{color:var(--ink-muted)}
 .res .body.bad{color:var(--err-ink)}
 .res .ph{min-height:120px;display:grid;place-items:center;text-align:center}
